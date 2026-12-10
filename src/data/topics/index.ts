@@ -82,5 +82,5 @@ export function relatedTopics(topic: Topic): Topic[] {
 }
 
 export { TOPIC_GROUPS };
-export type { Topic, TopicTranslation, GroupId, Priority, TopicSection, TopicFaq } from './types';
+export type { Topic, TopicTranslation, GroupId, Priority, TopicSection, TopicFaq, HubCard } from './types';
 export { HUB_CARDS, groupLabel, groupDescription, topicUi } from './types';
