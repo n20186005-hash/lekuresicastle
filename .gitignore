@@ -51,3 +51,6 @@ Thumbs.db
 coverage
 .eslintcache
 .stylelintcache
+
+# OpenNext build output
+/.open-next/
