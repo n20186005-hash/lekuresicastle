@@ -1,16 +1,17 @@
-import { dirname } from "path";
-import { fileURLToPath } from "url";
-import { FlatCompat } from "@eslint/eslintrc";
-
-const __filename = fileURLToPath(import.meta.url);
-const __dirname = dirname(__filename);
-
-const compat = new FlatCompat({
-  baseDirectory: __dirname,
-});
+import nextVitals from 'eslint-config-next/core-web-vitals';
 
 const eslintConfig = [
-  ...compat.extends("next/core-web-vitals"),
+  ...nextVitals,
+  {
+    files: [
+      'src/app/*/cookie-settings/CookieSettingsClient.tsx',
+      'src/components/ThemeToggle.tsx',
+    ],
+    rules: {
+      // These components read browser-only preferences after hydration.
+      'react-hooks/set-state-in-effect': 'warn',
+    },
+  },
 ];
 
 export default eslintConfig;
