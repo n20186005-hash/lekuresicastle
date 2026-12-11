@@ -15,8 +15,6 @@ import {
   type Locale,
 } from '@/lib/site';
 
-export const dynamicParams = false;
-
 type Params = Promise<{ locale: string }>;
 
 /** The topic centre exists where guides are actually published. */

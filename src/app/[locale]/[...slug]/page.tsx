@@ -12,8 +12,6 @@ import {
   type Locale,
 } from '@/lib/site';
 
-export const dynamicParams = false;
-
 type Params = Promise<{ locale: string; slug: string[] }>;
 
 export function generateStaticParams() {

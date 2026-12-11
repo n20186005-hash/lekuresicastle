@@ -8,9 +8,6 @@
     "nodejs_compat",
     "global_fetch_strictly_public"
   ],
-  "build": {
-    "command": "pnpm exec opennextjs-cloudflare build"
-  },
   "assets": {
     "directory": ".open-next/assets",
     "binding": "ASSETS"
