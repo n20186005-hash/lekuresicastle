@@ -331,4 +331,196 @@ export const SQ_CONTENT: Record<string, TopicTranslation> = {
       },
     ],
   },
+  'nearby/saranda-promenade': {
+    cardTitle: 'Shëtitorja e Sarandës',
+    cardText: 'Ecni përgjatë bregut Naim Frashëri nga ana e portit të trageteve deri te plazhi publik dhe shihni si ngjiten rrugët e qytetit në kodër.',
+    metaTitle: 'Shëtitorja e Sarandës | Udhëzues vizite',
+    metaDescription: 'Ecni përgjatë bregut Naim Frashëri nga ana e portit të trageteve deri te plazhi publik dhe shihni si ngjiten rrugët e qytetit në kodër.',
+    h1: 'Shëtitorja e Sarandës',
+    lead: 'Ecni përgjatë bregut Naim Frashëri nga ana e portit të trageteve deri te plazhi publik dhe shihni si ngjiten rrugët e qytetit në kodër.',
+    sections: [
+      {
+        heading: 'Historia dhe projektimi i bregut',
+        paragraphs: ['Rigjenerimi i shëtitores ekzistuese Naim Frashëri përtëriu hapësirën publike përgjatë gjirit të Sarandës. Vini re si shtegu i shtruar, stolat dhe gjelbërimi zënë vend mes plazhit dhe vargut të dyqaneve e kafeneve. Nga bregu dallohen nivelet e rrugëve që ngjiten në kodër.'],
+      },
+      {
+        heading: 'Itinerari në këmbë nga porti',
+        steps: ['Nga zona e portit drejtohuni te bregu i qendrës.', 'Ndiqni shëtitoren e shtruar duke mbajtur gjirin në të djathtë.', 'Te plazhi publik, ndaloni dhe shikoni prapa drejt vijës së lakuar të bregut. Kthehuni nga e njëjta rrugë e rrafshët ose ngjituni në qytet te një vendkalim i shënuar.'],
+      },
+      {
+        heading: 'Si të mbërrini dhe ta kombinoni me kalanë',
+        paragraphs: ['Nga qendra ose terminali i trageteve, ejani në këmbë. Për të parë të dyja, ecni fillimisht buzë gjirit dhe merrni një taksi për në Lëkurës në dritën e pasdites. Rruga lidhëse ngjitet vazhdimisht, ka trafik dhe segmente me pak hije.'],
+      },
+      {
+        heading: 'Pikat për fotografi dhe koha',
+        paragraphs: ['Nga fundi pranë plazhit publik, kthehuni nga vargu i ndërtesave përreth gjirit. Pranë ujit, përdorni kthesën e shtrimit si vijë në plan të parë. Shkoni në mëngjes për më shumë hapësirë ose në mbrëmje për dritat e kafeneve dhe pasqyrimet në ujë.'],
+      },
+    ],
+    faqs: [
+      {
+        q: 'A është shëtitorja falas?',
+        a: 'Po, ecja në shëtitoren publike është falas. Kafenetë dhe bizneset e tjera tarifojnë veçmas.',
+      },
+      {
+        q: 'A mund të marr karrocën e fëmijës?',
+        a: 'Bregu i shtruar është më i përshtatshëm se rruga në ngjitje për në kala. Përdorni vendkalimet kur dilni nga bregu.',
+      },
+      {
+        q: 'Ku është pika më praktike e nisjes?',
+        a: 'Nisuni nga bregu i qendrës, që arrihet nga terminali i trageteve.',
+      },
+      {
+        q: 'Kur të shkoj nëse dua perëndimin nga kalaja?',
+        a: 'Ecni buzë detit më herët dhe lini kohë për ngjitjen para perëndimit.',
+      },
+      {
+        q: 'A mund ta shoh kalanë nga bregu?',
+        a: 'Nga pjesa e hapur pranë plazhit, shikoni përpjetë mbi çatitë.',
+      },
+    ],
+  },
+  'nearby/monastery-of-forty-saints': {
+    cardTitle: 'Manastiri i Dyzet Shenjtorëve',
+    cardText: 'Eksploroni rrënojat e kishës së hershme bizantine të pelegrinazhit mbi Sarandë dhe pastaj vazhdoni veçmas për në Kalanë e Lëkurësit nëse dëshironi një ndalesë të dytë në kodër.',
+    metaTitle: 'Manastiri i Dyzet Shenjtorëve | Udhëzues vizite',
+    metaDescription: 'Eksploroni rrënojat e kishës së hershme bizantine të pelegrinazhit mbi Sarandë dhe pastaj vazhdoni veçmas për në Kalanë e Lëkurësit nëse dëshironi një ndalesë të dytë në kodër.',
+    h1: 'Manastiri i Dyzet Shenjtorëve',
+    lead: 'Eksploroni rrënojat e kishës së hershme bizantine të pelegrinazhit mbi Sarandë dhe pastaj vazhdoni veçmas për në Kalanë e Lëkurësit nëse dëshironi një ndalesë të dytë në kodër.',
+    sections: [
+      {
+        heading: 'Kishë pelegrinazhi mbi Sarandë',
+        paragraphs: ['Manastiri lidhet me Dyzet Martirët e Sebastes dhe daton nga periudha e hershme bizantine. Filloni duke ndjekur gjurmën e kishës nga muret që kanë mbetur. Vini re vijat e lakuara të mureve dhe lidhjen e rrënojave me kodrën.'],
+      },
+      {
+        heading: 'Rruga nëpër rrënoja',
+        steps: ['Nisuni nga hyrja e shënuar.', 'Ndiqni me sy muret nga shtegu i lejuar për vizitorët.', 'Mbylleni vizitën në një pjesë të sheshtë e të hapur të shtegut për pamjen e qytetit. Respektoni kufizimet dhe mos hyni në hapësirat e mbyllura poshtë.'],
+      },
+      {
+        heading: 'Transporti dhe koha e vizitës',
+        paragraphs: ['Përdorni vendndodhjen e manastirit kur porositni një taksi nga Saranda. Manastiri dhe kalaja kanë rrugë të veçanta hyrjeje. Nëse i vizitoni të dyja, shkoni në manastir në orët më të freskëta, pushoni në qytet dhe lini kalanë për dritën e pasdites. Shihni orarin dhe kushtet e hyrjes para nisjes.'],
+      },
+      {
+        heading: 'Fotografimi i mureve',
+        paragraphs: ['Nga shtegu i vizitorëve përdorni një kuadër të gjerë për muret dhe shpatin së bashku. Pastaj lëvizni përgjatë shtegut derisa drita anësore të nxjerrë në pah teksturën e gurit. Qëndroni larg mureve dhe fotografoni nga toka e qëndrueshme.'],
+      },
+    ],
+    faqs: [
+      {
+        q: 'A është i njëjti vend me Kalanë e Lëkurësit?',
+        a: 'Janë dy monumente të veçanta mbi kodra, me hyrje dhe rrugë të ndryshme.',
+      },
+      {
+        q: 'Pse lidhet manastiri me emrin e qytetit?',
+        a: 'Kushtimi ndaj Dyzet Shenjtorëve lidhet me emrin Sarandë.',
+      },
+      {
+        q: 'A mund të hyj në hapësirat poshtë?',
+        a: 'Hyni vetëm në zonat që stafi ka shënuar si të hapura. Ndiqni shtegun e shënuar në rrënoja.',
+      },
+      {
+        q: 'Ku mund të shoh kushtet e hyrjes?',
+        a: 'Për orarin dhe hyrjen, shihni njoftimin e fundit të DRTK Vlorë ose tabelën në hyrje.',
+      },
+      {
+        q: 'Çfarë këpucësh të vesh?',
+        a: 'Zgjidhni këpucë që kapin mirë gurët e parrafshët dhe merrni ujë për shtegun e ekspozuar.',
+      },
+    ],
+  },
+  'nearby/ksamil': {
+    cardTitle: 'Plazhi i Ksamilit',
+    cardText: 'Nisuni nga bregu i fshatit, zgjidhni një gji të vogël për not dhe lini kohë të ecni përgjatë bregut për t’i parë ishujt nga një kënd tjetër.',
+    metaTitle: 'Plazhi i Ksamilit | Udhëzues vizite',
+    metaDescription: 'Nisuni nga bregu i fshatit, zgjidhni një gji të vogël për not dhe lini kohë të ecni përgjatë bregut për t’i parë ishujt nga një kënd tjetër.',
+    h1: 'Plazhi i Ksamilit',
+    lead: 'Nisuni nga bregu i fshatit, zgjidhni një gji të vogël për not dhe lini kohë të ecni përgjatë bregut për t’i parë ishujt nga një kënd tjetër.',
+    sections: [
+      {
+        heading: 'Peizazhi bregdetar dhe çfarë të vëzhgoni',
+        paragraphs: ['Ksamili shtrihet midis Sarandës dhe peizazhit lagunor të Butrintit. Familjet nisën të vendoseshin në fshatin modern në fund të viteve 1960, kur kultivimi i agrumeve ndihmoi në formësimin e peizazhit përreth. Gjiret përballë fshatit rrethohen nga kepa të ulët shkëmborë dhe ishuj të vegjël. Vini re si ndryshon pamja midis plazhit të cekët qendror dhe skajit të gjirit. Tarracat dhe molat u përkasin stacioneve të veçanta të plazhit.'],
+      },
+      {
+        heading: 'Një shëtitje e shkurtër buzë detit',
+        steps: ['Nga fshati zbritni te plazhi i shënuar në hartë.', 'Shihni tabelat dhe zgjidhni një zonë për not.', 'Ndiqni shtegun e hyrjes publike për një kënd tjetër mbi ishujt. Kur bregu ndërpritet nga një tarracë ose mol, kthehuni te rruga e fshatit.'],
+      },
+      {
+        heading: 'Transporti nga Saranda',
+        paragraphs: ['Ndiqni me makinë ose taksi rrugën Sarandë–Butrint drejt jugut dhe bëjeni në këmbë pjesën e fundit nga fshati. Në verë lini kohë për trafikun dhe parkimin. Pyetni për nisjen e autobusit para se të mbështeteni tek ai për kthim dhe nisuni me kohë nëse kalaja është ndalesa e mbrëmjes.'],
+      },
+      {
+        heading: 'Fotografi nga bregu',
+        paragraphs: ['Përdorni skajin e gjirit për të vendosur kepin shkëmbor në plan të parë dhe ishujt pas tij. Në mëngjes plazhi qendror ka më pak njerëz. Nga një shteg publik më lart dallohen më mirë brezat e ngjyrave të ujit.'],
+      },
+    ],
+    faqs: [
+      {
+        q: 'A duhet të marr shezlong me qira?',
+        a: 'Shihni tabelat në gjirin që zgjidhni. Shërbimet dhe qasja publike ndryshojnë sipas segmentit.',
+      },
+      {
+        q: 'Si mund t’i shoh ishujt?',
+        a: 'Ishujt duken nga bregu. Nëse dëshironi të dilni në det, pyesni një operator lokal për nisjet me varkë.',
+      },
+      {
+        q: 'Kur të mbërrij në verë?',
+        a: 'Mbërrini në mëngjes që të keni kohë për parkim dhe për të zgjedhur gjirin.',
+      },
+      {
+        q: 'A mund ta kombinoj Ksamilin me Lëkurësin?',
+        a: 'Po. Vizitoni Ksamilin gjatë ditës dhe lini kohë për t’u kthyer në Sarandë para perëndimit.',
+      },
+      {
+        q: 'A duhet të vizitoj edhe Butrintin?',
+        a: 'Nëse arkeologjia është përparësia juaj, filloni në Butrint dhe bëni një ndalesë të shkurtër në Ksamil.',
+      },
+    ],
+  },
+  'nearby/butrint-national-park': {
+    cardTitle: 'Parku Arkeologjik i Butrintit',
+    cardText: 'Ndiqni itinerarin e shënuar nga teatri në rrëzë të kodrës te bazilika e mëvonshme dhe muzeu në majë, me pamje mbi kanalin e Vivarit.',
+    metaTitle: 'Parku Arkeologjik i Butrintit | Udhëzues vizite',
+    metaDescription: 'Ndiqni itinerarin e shënuar nga teatri në rrëzë të kodrës te bazilika e mëvonshme dhe muzeu në majë, me pamje mbi kanalin e Vivarit.',
+    h1: 'Parku Arkeologjik i Butrintit',
+    lead: 'Ndiqni itinerarin e shënuar nga teatri në rrëzë të kodrës te bazilika e mëvonshme dhe muzeu në majë, me pamje mbi kanalin e Vivarit.',
+    sections: [
+      {
+        heading: 'Nga qyteti antik te peizazhi i fortifikuar',
+        paragraphs: ['Butrinti është pjesë e Trashëgimisë Botërore të UNESCO-s dhe ruan shtresa greke, romake e të periudhave të mëvonshme. Te teatri, krahasoni shkallaret prej guri me ndërtimet më të vona pranë tij. Më tej, pagëzimorja dhe bazilika e madhe tregojnë periudhën e krishterë të qytetit. Muret, portat dhe fortifikimi në majë pasqyrojnë pozicionin strategjik pranë kanalit.'],
+      },
+      {
+        heading: 'Itinerari arkeologjik në këmbë',
+        steps: ['Nisuni te hyrja e sitit pranë kanalit të Vivarit dhe merrni hartën.', 'Vizitoni teatrin dhe ndiqni shtegun e poshtëm të shënuar pranë pagëzimores dhe bazilikës.', 'Kaloni pranë mureve e portave dhe ngjituni në muze nëse shtegu i sipërm është i hapur. Kthehuni nga rruga e shënuar.'],
+      },
+      {
+        heading: 'Si të gjeni hyrjen e duhur',
+        paragraphs: ['Nga Saranda udhëtoni drejt jugut përmes Ksamilit. Tregojini shoferit hyrjen e sitit arkeologjik pranë kanalit, sepse territori i mbrojtur shtrihet përtej rrënojave me biletë. Filloni këtu në mëngjes nëse planifikoni perëndimin në Kalanë e Lëkurësit.'],
+      },
+      {
+        heading: 'Pikat për fotografi dhe çfarë të merrni',
+        paragraphs: ['Fotografoni teatrin nga shtegu i vizitorëve që të duket lakimi i shkallareve. Te bazilika, përdorni një hapje për të treguar vargun e mureve. Mbylleni me një pamje të gjerë mbi kanalin nga pjesa e sipërme. Merrni ujë dhe këpucë me taban të përshtatshëm për shkallët prej guri dhe ngjitjen.'],
+      },
+    ],
+    faqs: [
+      {
+        q: 'Cilën pjesë të Butrintit mbulon ky udhëzues?',
+        a: 'Sitin arkeologjik me biletë, përfshirë teatrin, bazilikën dhe muzeun në majë.',
+      },
+      {
+        q: 'A duhet ta kaloj kanalin e Vivarit?',
+        a: 'Hyrja e vizitorëve në sitin arkeologjik është në anën e Ksamilit.',
+      },
+      {
+        q: 'A vlen bileta e kalasë për Butrintin?',
+        a: 'Dy sitet kanë kushte të veçanta. Për hyrjen në Butrint, shihni informacionin e fondacionit për vizitat.',
+      },
+      {
+        q: 'A mund ta shmang ngjitjen?',
+        a: 'Filloni me monumentet poshtë dhe kthehuni para ngjitjes drejt muzeut. Në hyrje pyesni për rrugën më të lehtë.',
+      },
+      {
+        q: 'A mund ta shoh mozaikun e pagëzimores?',
+        a: 'Ndiqni udhëzimet te pagëzimorja. Qëndroni në shtegun e vizitorëve dhe respektoni çdo mbulesë mbrojtëse.',
+      },
+    ],
+  },
 };

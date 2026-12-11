@@ -9,56 +9,52 @@ export const NEARBY_TOPICS: Topic[] = [
     keyword: 'lekuresi castle saranda promenade',
     intent: 'Combine the hilltop castle with a walk along the Sarandë waterfront.',
     related: ['itineraries/saranda-half-day', 'comparisons/lekuresi-vs-saranda-waterfront', 'guides/how-to-get-there', 'nearby/monastery-of-forty-saints'],
-    sources: ['aktSarande', 'sarandaInfo', 'maps', 'municipality'],
+    sources: ['promenade', 'aktSarande', 'sarandaInfo', 'municipality'],
     en: {
-      cardTitle: 'Castle & Sarandë promenade',
-      cardText: 'Two complementary views of the same bay, one from above and one at water level.',
-      metaTitle: 'Lëkurësi Castle & the Sarandë Promenade | Walking Pair',
-      metaDescription:
-        'How to combine Lëkurësi Castle with a walk on the Sarandë promenade: why the two views complement each other, a workable order and the climb between them.',
-      h1: 'Lëkurësi Castle and the Sarandë promenade',
-      lead:
-        'The castle and the waterfront are the two easiest Sarandë experiences to pair. One gives you the whole bay from above; the other puts you in the town at water level. This page is about the order and the climb between them, not a directory of businesses.',
+      cardTitle: 'Sarandë Promenade',
+      cardText: 'Walk the Naim Frashëri waterfront from the ferry-port side to the public beach and read the town’s hillside street plan from the bay.',
+      metaTitle: 'Sarandë Promenade | Visitor Guide',
+      metaDescription: 'Walk the Naim Frashëri waterfront from the ferry-port side to the public beach and read the town’s hillside street plan from the bay.',
+      h1: 'Sarandë Promenade',
+      lead: 'Walk the Naim Frashëri waterfront from the ferry-port side to the public beach and read the town’s hillside street plan from the bay.',
       sections: [
         {
-          heading: 'Why the two views work together',
-          paragraphs: [
-            'From the ramparts you read the shape of the bay, the curve of the waterfront and how the town climbs into the hills. From the promenade you see the same hill from below, with the castle as a landmark above the rooftops.',
-            'Doing both in one outing gives a much clearer mental map of Sarandë than either one alone, especially on a first day in town.',
-          ],
+          heading: 'Waterfront history and design',
+          paragraphs: ['The regeneration of the existing Naim Frashëri promenade renewed the public frontage along Sarandë’s bay. Notice how the paved walking strip, seating and planted edges fit between the beach and the frontage of shops and cafés. From the shore you can trace the tiers of streets climbing behind the town.'],
         },
         {
-          heading: 'A workable order',
-          paragraphs: [
-            'In hot weather, start with the promenade in the morning or late afternoon and go up to the castle for the last light. If you prefer a quieter hill, reverse it: take a taxi up early, then come back down and walk the waterfront.',
-            'The connecting section is a hill road with traffic and little shade, not a seaside stroll. If you walk it, take water and allow real time; if not, use a taxi in at least one direction.',
-          ],
-          bullets: [
-            'Morning: promenade, coffee, orientation at water level.',
-            'Late afternoon: taxi or drive up to the castle.',
-            'Evening: return to the waterfront for a level, lit walk.',
-          ],
+          heading: 'Walking route from the ferry port',
+          steps: ['Leave the port area towards the city-centre waterfront.', 'Follow the paved shore with the bay on your right.', 'At the public beach, pause to look back along the curved frontage. Return along the same level route or head uphill into the town at a marked crossing.'],
         },
         {
-          heading: 'Practical cautions',
-          paragraphs: [
-            'We do not publish a walking time for the climb, a bus timetable or a list of named venues along the promenade, because these vary and are better checked locally. The national tourism agency page for Sarandë is a good starting point for the town layout.',
-            'If you have limited mobility, treat the waterfront as the accessible half of this pairing and read the accessibility guide before attempting the hill.',
-          ],
+          heading: 'Getting here and pairing it with the castle',
+          paragraphs: ['From the centre or ferry terminal, approach on foot. To do both stops, walk the shore first and arrange a taxi uphill to Lëkurësi for late light. The connecting road climbs steadily and has traffic and stretches with little shade.'],
+        },
+        {
+          heading: 'Photo stops and timing',
+          paragraphs: ['At the public beach end, turn back for the sweep of buildings around the bay. At water level, use the curve of the paving as a foreground line. Go in the morning for more room on the path or later for lit cafés and reflections on the water.'],
         },
       ],
       faqs: [
         {
-          q: 'Can I walk from the Sarandë promenade to Lëkurësi Castle?',
-          a: 'It is possible for fit walkers, but it is a sustained uphill road with traffic and little shade, not a level seafront walk. Many visitors take a taxi up and walk back down, or use a taxi both ways.',
+          q: 'Is the promenade free to walk?',
+          a: 'Yes, the public walkway is free. Cafés and other businesses charge separately.',
         },
         {
-          q: 'Which should I visit first, the castle or the promenade?',
-          a: 'For sunset, do the promenade earlier and the castle last. For a quieter castle and cooler air, go up in the morning and walk the waterfront afterwards.',
+          q: 'Can I take a pushchair?',
+          a: 'The paved waterfront is a better choice than the uphill castle road. Use crossings when leaving the shore.',
         },
         {
-          q: 'Can I see the castle from the promenade?',
-          a: 'Yes, the fortress is a landmark on the hill above the town and is visible from many points along the waterfront, which makes it a useful orientation point.',
+          q: 'Where is the most useful starting point?',
+          a: 'Use the city-centre waterfront reached from the ferry terminal.',
+        },
+        {
+          q: 'When should I go if I also want castle sunset?',
+          a: 'Walk the shore earlier and leave time to get uphill before sunset.',
+        },
+        {
+          q: 'Can I see the castle from the waterfront?',
+          a: 'Look uphill above the rooftops from the open stretch by the beach.',
         },
       ],
     },
@@ -70,56 +66,52 @@ export const NEARBY_TOPICS: Topic[] = [
     keyword: 'forty saints monastery saranda',
     intent: 'Add a second historic site above Sarandë to the same half-day.',
     related: ['itineraries/saranda-half-day', 'history/saranda-fortifications', 'nearby/saranda-promenade', 'guides/how-long-to-spend'],
-    sources: ['aktSarande', 'sarandaInfo', 'heritage', 'maps'],
+    sources: ['vloreMonuments', 'aktSarande', 'sarandaInfo', 'heritage'],
     en: {
       cardTitle: 'Monastery of the Forty Saints',
-      cardText: 'A second historic hill site to pair with the castle, without inventing its details.',
-      metaTitle: 'Monastery of the Forty Saints & Lëkurësi Castle | Sarandë',
-      metaDescription:
-        'How to combine the Monastery of the Forty Saints with Lëkurësi Castle in one Sarandë half-day, and which site details need local confirmation.',
-      h1: 'The Monastery of the Forty Saints and Lëkurësi Castle',
-      lead:
-        'Sarandë takes its modern name from the tradition of the Forty Saints, and the monastery site above the town is the historic landmark behind it. Pairing it with Lëkurësi Castle gives a half-day of two very different hilltop monuments.',
+      cardText: 'Explore the remains of the early Byzantine pilgrimage church above Sarandë, then continue separately to Lëkurësi Castle if you want a second hilltop stop.',
+      metaTitle: 'Monastery of the Forty Saints | Visitor Guide',
+      metaDescription: 'Explore the remains of the early Byzantine pilgrimage church above Sarandë, then continue separately to Lëkurësi Castle if you want a second hilltop stop.',
+      h1: 'Monastery of the Forty Saints',
+      lead: 'Explore the remains of the early Byzantine pilgrimage church above Sarandë, then continue separately to Lëkurësi Castle if you want a second hilltop stop.',
       sections: [
         {
-          heading: 'Two different monuments, one hillside city',
-          paragraphs: [
-            'The monastery is a religious site with its own history and remains; Lëkurësi Castle is an Ottoman-period military structure. They are sometimes grouped together as "the viewpoints above Sarandë", but their dates, purposes and condition are unrelated.',
-            'Visit them as separate stops with their own access arrangements. We do not publish opening hours, entry charges or a restoration status for the monastery because we could not verify current official information.',
-          ],
+          heading: 'A pilgrimage church above Sarandë',
+          paragraphs: ['The monastery is associated with the Forty Martyrs of Sebaste and dates back to the early Byzantine period. Start by following the footprint of the church from the surviving masonry. Look for the curved wall lines and the relationship between the remains and the hillside rather than expecting a roofed church.'],
         },
         {
-          heading: 'A sensible half-day order',
-          paragraphs: [
-            'Start with the monastery in the cooler part of the day, return towards the town for a break, then go up to the castle for the late-afternoon light. This avoids the steepest heat and keeps the best panorama for last.',
-            'Both stops involve hills and transport between them; do not treat them as adjacent buildings on one pedestrian route. Confirm each location on a live map before setting out.',
-          ],
-          bullets: [
-            'Morning: the monastery site.',
-            'Midday: back in town, out of the heat.',
-            'Late afternoon: Lëkurësi Castle and sunset.',
-          ],
+          heading: 'Route through the ruins',
+          steps: ['Start at the signed site entrance.', 'Read the surviving wall lines from the permitted visitor path.', 'Finish on an open, level part of the route for a view across the town. Follow the boundary markers and leave any closed lower spaces undisturbed.'],
         },
         {
-          heading: 'What to check locally',
-          paragraphs: [
-            'Ask Sarandë tourist information or your accommodation about current access, any services at the monastery and the state of the approach roads. The heritage authority is the appropriate source for conservation questions.',
-            'Our half-day itinerary shows how these two stops fit with the waterfront without pretending a precise timetable exists.',
-          ],
+          heading: 'Transport and timing',
+          paragraphs: ['Use the monastery’s map pin when arranging a taxi from Sarandë. The monastery and the castle have separate approaches. If pairing them, visit the monastery in the cooler part of the day, break in town and reserve the castle for late light. Check the posted opening and admission arrangements before leaving.'],
+        },
+        {
+          heading: 'Photographing the masonry',
+          paragraphs: ['From the visitor path, take a wide frame to show the walls and slope together. Then move along the path until side light picks out the texture of the masonry. Keep off the walls and use a wider frame from solid ground.'],
         },
       ],
       faqs: [
         {
-          q: 'Is the Monastery of the Forty Saints near Lëkurësi Castle?',
-          a: 'Both are on hills around Sarandë and are often paired in a half-day, but they are separate sites with separate access roads. Check each on a map rather than assuming you can walk directly between them.',
+          q: 'Is this the same site as Lëkurësi Castle?',
+          a: 'They are two separate hilltop monuments, with different entrances and access roads.',
         },
         {
-          q: 'Is there an entrance fee for the Forty Saints monastery?',
-          a: 'We could not verify a current official entry fee or opening hours, so we do not publish one. Check with local tourist information before visiting.',
+          q: 'Why is the monastery linked to the town’s name?',
+          a: 'Its dedication to the Forty Saints is associated with the name Sarandë.',
         },
         {
-          q: 'Why is Sarandë called Sarandë?',
-          a: 'The modern name is widely linked to the tradition of the Forty Saints and the monastery above the town. For a documented account, consult the national tourism agency and local heritage sources listed below.',
+          q: 'Can I enter the lower spaces?',
+          a: 'Enter only areas marked open by the site staff. Stay on the marked route through the ruins.',
+        },
+        {
+          q: 'Where can I check entry arrangements?',
+          a: 'Use the latest notice from DRTK Vlorë or the sign at the entrance for hours and admission.',
+        },
+        {
+          q: 'What shoes are useful?',
+          a: 'Choose shoes with grip for uneven stone and bring water for the exposed path.',
         },
       ],
     },
@@ -131,56 +123,52 @@ export const NEARBY_TOPICS: Topic[] = [
     keyword: 'lekuresi castle to ksamil',
     intent: 'Decide whether the castle and Ksamil belong in the same day.',
     related: ['itineraries/saranda-one-day', 'nearby/butrint-national-park', 'guides/best-time-to-visit', 'guides/how-long-to-spend'],
-    sources: ['aktSarande', 'sarandaInfo', 'maps', 'municipality'],
+    sources: ['ksamilBeach', 'ksamilHistory', 'municipality', 'sarandaInfo'],
     en: {
-      cardTitle: 'Castle to Ksamil',
-      cardText: 'How a hilltop fortress fits into a beach day on the southern coast.',
-      metaTitle: 'Lëkurësi Castle to Ksamil | Combining Both in One Day',
-      metaDescription:
-        'Can you visit Lëkurësi Castle and Ksamil in one day? A realistic order, transport considerations, seasonal crowds and what to confirm locally.',
-      h1: 'Combining Lëkurësi Castle with Ksamil',
-      lead:
-        'Ksamil, south of Sarandë, is a beach and lagoon destination with a completely different rhythm from a hilltop ruin. Combining them works, but only if you accept that they are not neighbours and that transport sets the pace.',
+      cardTitle: 'Ksamil Beach',
+      cardText: 'Start at the village waterfront, choose one cove for swimming and leave time to follow the shore far enough to see the islands from a second angle.',
+      metaTitle: 'Ksamil Beach | Visitor Guide',
+      metaDescription: 'Start at the village waterfront, choose one cove for swimming and leave time to follow the shore far enough to see the islands from a second angle.',
+      h1: 'Ksamil Beach',
+      lead: 'Start at the village waterfront, choose one cove for swimming and leave time to follow the shore far enough to see the islands from a second angle.',
       sections: [
         {
-          heading: 'A realistic shape for the day',
-          paragraphs: [
-            'A workable plan gives the morning to the southern coast and the evening to the castle. Beaches are best in clear daylight, while the fortress is at its best in the last hour of light.',
-            'Driving yourself, hiring a car or agreeing a day rate with a driver gives the most flexibility. We do not publish bus times or fares because we could not verify a current timetable for this route.',
-          ],
-          bullets: [
-            'Morning to afternoon: Ksamil and the coast.',
-            'Late afternoon: return towards Sarandë.',
-            'Sunset: Lëkurësi Castle, then descend after dark.',
-          ],
+          heading: 'Coastal setting and what to look for',
+          paragraphs: ['Ksamil sits between Sarandë and Butrint’s lagoon landscape. Families settled in the modern village from the late 1960s, when citrus cultivation helped shape the surrounding landscape. The village-facing coves are framed by low rocky points and small offshore islands. Watch how the view changes between the shallow central beach and the edge of the cove. Terraces and jetties belong to individual beach stations.'],
         },
         {
-          heading: 'Seasonality and time pressure',
-          paragraphs: [
-            'In July and August, both Ksamil and the castle road are at their busiest. Parking, traffic and the search for a beach space can consume the extra time you thought you had, so pick a shorter beach stop rather than trying to fit in Butrint, Ksamil and a long sunset dinner.',
-            'Outside the main season the pressure drops, but beach services and transport options are more variable. Check locally on the day.',
-          ],
+          heading: 'A short waterfront walk',
+          steps: ['From the village, descend towards the beach shown on the map.', 'Check the beach signage and choose a swimming area.', 'Walk along the public access path to change the angle on the islands. Where the shoreline is interrupted by a terrace or jetty, return to the village street.'],
         },
         {
-          heading: 'What not to assume',
-          paragraphs: [
-            'We do not publish a current beach entry charge, sunbed price, bus timetable or a precise driving time between the two places. Those are seasonal, operator-set and easily outdated.',
-            'Use the map link to check the route for your date, and read our one-day itinerary for an order that includes Butrint as an alternative.',
-          ],
+          heading: 'Transport from Sarandë',
+          paragraphs: ['Follow the Sarandë–Butrint road south by car or taxi, then walk the final section from the village. In summer, allow time for traffic and parking. Ask locally about the current bus departure before relying on it for the return; leave in time for the castle if it is your evening stop.'],
+        },
+        {
+          heading: 'Photography from the shore',
+          paragraphs: ['Use the edge of the cove to put the rocky point in the foreground and the islands beyond. Morning gives a quieter frame at the central beach. An elevated public path offers a clearer view of the different bands of water colour.'],
         },
       ],
       faqs: [
         {
-          q: 'Can you visit Lëkurësi Castle and Ksamil in one day?',
-          a: 'Yes, with your own transport or a pre-arranged driver: Ksamil in the morning or afternoon and the castle for the evening light. It is a full day, so avoid adding a long third stop.',
+          q: 'Do I have to rent a sunbed?',
+          a: 'Check the posted arrangements at your chosen cove. Beach station services and public access differ by section.',
         },
         {
-          q: 'How do I get from Lëkurësi Castle to Ksamil?',
-          a: 'The practical options are a hired car, a taxi or an organised excursion. We could not verify a current public bus timetable for this route, so check with local tourist information on the day.',
+          q: 'How can I see the islands?',
+          a: 'They are visible from shore. Ask a local boat operator about departures if you want to go out on the water.',
         },
         {
-          q: 'Should I choose Ksamil or Butrint with the castle?',
-          a: 'Choose based on your interest: Butrint for archaeology and a UNESCO landscape, Ksamil for beaches and lagoons. Trying to do both thoroughly plus a sunset at the castle makes for a rushed day.',
+          q: 'When should I arrive in summer?',
+          a: 'Arrive in the morning to allow time to find parking and choose a cove.',
+        },
+        {
+          q: 'Can I combine Ksamil and Lëkurësi?',
+          a: 'Yes. Make Ksamil the daytime stop and leave time to return to Sarandë before sunset.',
+        },
+        {
+          q: 'Should I also visit Butrint?',
+          a: 'If archaeology is your priority, start at Butrint and keep the Ksamil stop short.',
         },
       ],
     },
@@ -192,57 +180,52 @@ export const NEARBY_TOPICS: Topic[] = [
     keyword: 'lekuresi castle butrint',
     intent: 'Plan a castle-plus-Butrint day with verified, separate site information.',
     related: ['itineraries/saranda-one-day', 'history/saranda-fortifications', 'nearby/ksamil', 'guides/how-long-to-spend'],
-    sources: ['butrint', 'aktSarande', 'heritage', 'maps', 'sarandaInfo'],
+    sources: ['butrint', 'aktSarande', 'heritage', 'sarandaInfo'],
     en: {
-      cardTitle: 'Castle & Butrint',
-      cardText: 'Two separate monuments, two separate sets of tickets and opening hours.',
-      metaTitle: 'Lëkurësi Castle and Butrint | Planning Both in One Day',
-      metaDescription:
-        'How to combine Lëkurësi Castle with Butrint National Park: a workable order, why their history and tickets are separate, and where to check current opening information.',
-      h1: 'Lëkurësi Castle and Butrint in one day',
-      lead:
-        'Butrint is the major archaeological landscape south of Sarandë and a UNESCO World Heritage Site; Lëkurësi Castle is a compact Ottoman-period hill fort above the town. They are frequently searched together, and they can share a day, but they share almost nothing else.',
+      cardTitle: 'Butrint Archaeological Site',
+      cardText: 'Follow the marked route from the theatre at the foot of the hill to the later basilica and the hilltop museum, with views over the Vivari Channel.',
+      metaTitle: 'Butrint Archaeological Site | Visitor Guide',
+      metaDescription: 'Follow the marked route from the theatre at the foot of the hill to the later basilica and the hilltop museum, with views over the Vivari Channel.',
+      h1: 'Butrint Archaeological Site',
+      lead: 'Follow the marked route from the theatre at the foot of the hill to the later basilica and the hilltop museum, with views over the Vivari Channel.',
       sections: [
         {
-          heading: 'Two sites, independent arrangements',
-          paragraphs: [
-            'Butrint has its own ticket, opening hours, visitor route and management. Lëkurësi Castle is an open hilltop ruin with an independent restaurant. A ticket for one does not cover the other, and this guide does not sell either.',
-            'Check Butrint current opening arrangements and prices with the official park or UNESCO-linked sources before you travel; we do not reproduce numbers that change between seasons.',
-          ],
+          heading: 'From ancient city to fortified landscape',
+          paragraphs: ['Butrint is a UNESCO World Heritage Site with Greek, Roman and later layers. At the theatre, compare its stone seating with the later structures nearby. Farther along, the baptistery and great basilica show the city’s Christian period. The walls, gates and hilltop fortification reflect the strategic position by the channel.'],
         },
         {
-          heading: 'A workable order',
-          paragraphs: [
-            'Give Butrint the morning and early afternoon, when there is time to walk the archaeological route without rushing. Return towards Sarandë in the late afternoon and go up to the castle for the view and sunset.',
-            'This order also respects the light: archaeological detail reads better in even daylight, while the hill is at its best at the end of the day.',
-          ],
-          bullets: [
-            'Morning: travel south to Butrint.',
-            'Midday: walk the site at an unhurried pace.',
-            'Late afternoon: return to Sarandë.',
-            'Sunset: Lëkurësi Castle and the descent after dark.',
-          ],
+          heading: 'Walking the archaeological circuit',
+          steps: ['Start at the archaeological entrance beside the Vivari Channel and pick up the site plan.', 'Visit the theatre, then follow the signed lower path past the baptistery and basilica.', 'Continue past the walls and gates, then climb to the museum if the upper path is open. Return on the signed route.'],
         },
         {
-          heading: 'The historical link, briefly',
-          paragraphs: [
-            'National tourism sources connect Lëkurësi Castle with controlling the road towards Butrint in the Ottoman period. That is a historical relationship between a route and a fortress, not a reason to treat the two monuments as one site.',
-            'Our fortifications guide sets out the different periods more fully. For Butrint itself, the UNESCO listing in the sources below is the authoritative starting point.',
-          ],
+          heading: 'Getting to the correct entrance',
+          paragraphs: ['Travel south from Sarandë on the road through Ksamil. Give the driver the archaeological entrance at the channel rather than a general park pin, since the protected landscape extends beyond the ticketed ruins. Start here in the morning if you are combining it with sunset at Lëkurësi Castle.'],
+        },
+        {
+          heading: 'Photo stops and what to bring',
+          paragraphs: ['Frame the theatre from the visitor path so the curve of the seats is visible. At the basilica, use an opening to show the sequence of walls. Finish with a wide view from the upper grounds over the channel. Bring water and shoes with grip for stone steps and the climb.'],
         },
       ],
       faqs: [
         {
-          q: 'Is Lëkurësi Castle part of Butrint National Park?',
-          a: 'No. They are separate sites with separate tickets and opening arrangements. The castle is on the hill above Sarandë; Butrint is a UNESCO archaeological landscape to the south.',
+          q: 'Which part of Butrint does this guide cover?',
+          a: 'The ticketed archaeological site, including the theatre, basilica and hilltop museum.',
         },
         {
-          q: 'Can I visit Butrint and Lëkurësi Castle in one day?',
-          a: 'Yes: Butrint in the morning and early afternoon, the castle for the late-afternoon view and sunset. Allow real travel time between them and check Butrint current opening details first.',
+          q: 'Do I need to cross the Vivari Channel?',
+          a: 'The archaeological visitor entrance is on the Ksamil side of the channel.',
         },
         {
-          q: 'Is there a combined ticket?',
-          a: 'We are not aware of a verified combined ticket and do not sell tickets. Check official channels for each site before travelling.',
+          q: 'Does the castle ticket cover Butrint?',
+          a: 'The two sites have separate arrangements. Check the foundation’s visit information for admission to Butrint.',
+        },
+        {
+          q: 'Can I avoid the uphill section?',
+          a: 'Start with the lower monuments and turn back before the climb to the museum. Ask at the entrance for the easiest current route.',
+        },
+        {
+          q: 'Can I see the baptistery mosaic?',
+          a: 'Follow the instructions at the baptistery. Keep to the visitor route and respect any protective covering.',
         },
       ],
     },
@@ -254,7 +237,7 @@ export const NEARBY_TOPICS: Topic[] = [
     keyword: 'saranda half day itinerary',
     intent: 'Follow a short route with the castle as the core stop.',
     related: ['itineraries/saranda-one-day', 'nearby/monastery-of-forty-saints', 'nearby/saranda-promenade', 'guides/how-long-to-spend'],
-    sources: ['aktSarande', 'sarandaInfo', 'maps', 'municipality'],
+    sources: ['promenade', 'aktSarande', 'sarandaInfo', 'municipality'],
     en: {
       cardTitle: 'Half-day in Sarandë',
       cardText: 'A realistic 4-5 hour route with the castle as the main stop.',

@@ -15,6 +15,7 @@ export type TopicSection = {
   heading: string;
   paragraphs?: string[];
   bullets?: string[];
+  steps?: string[];
 };
 
 export type TopicFaq = { q: string; a: string };

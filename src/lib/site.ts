@@ -142,6 +142,22 @@ export const SOURCES = {
     label: 'UNESCO — Butrint World Heritage Site',
     url: 'https://whc.unesco.org/en/list/570/',
   },
+  promenade: {
+    label: 'Albanian National Tourism Agency — City Promenade',
+    url: 'https://akt.gov.al/en/attractions/the-city-promenade/',
+  },
+  vloreMonuments: {
+    label: 'IKTK — Vlorë cultural monuments register',
+    url: 'https://iktk.gov.al/site/wp-content/uploads/2025/04/Lista-e-Pasurive-Kulturore_Monumentet_-Qarku-Vlore.pdf#page=16',
+  },
+  ksamilBeach: {
+    label: 'Albanian National Tourism Agency — Ksamil Beach',
+    url: 'https://akt.gov.al/en/tourist_areas/Ksamil-beach/',
+  },
+  ksamilHistory: {
+    label: 'World Bank — Ksamil Integrated Urban Regeneration Concept',
+    url: 'https://documents1.worldbank.org/curated/en/675511627452216798/pdf/Ksamil-Integrated-Urban-Regeneration-Concept-Urban-Lab-Final-Report.pdf#page=20',
+  },
   maps: {
     label: 'Lëkurësi Castle on Google Maps',
     url: MAPS_URL,

@@ -2,12 +2,14 @@ import { notFound } from 'next/navigation';
 import { setRequestLocale } from 'next-intl/server';
 import type { Metadata } from 'next';
 import TopicPage from '@/components/TopicPage';
+import { getNearbyPlace } from '@/data/topics/places';
 import { allTopicRoutes, getTopic, getTopicContent, publishedLocales } from '@/data/topics';
 import {
   HERO_IMAGE_URL,
   isLocale,
   localeUrl,
   OG_LOCALE,
+  SITE_URL,
   topicLanguages,
   type Locale,
 } from '@/lib/site';
@@ -31,6 +33,10 @@ export async function generateMetadata({ params }: { params: Params }): Promise<
 
   const path = `/${key}`;
   const url = localeUrl(locale, path);
+  const place = getNearbyPlace(key);
+  const image = place
+    ? { url: `${SITE_URL}${place.image.path}`, width: 1120, height: place.image.height, alt: place.names[locale] }
+    : { url: HERO_IMAGE_URL, width: 1200, height: 630, alt: 'Lëkurësi Castle above Sarandë, Albania' };
 
   return {
     title: content.metaTitle,
@@ -46,13 +52,13 @@ export async function generateMetadata({ params }: { params: Params }): Promise<
       siteName: 'Lëkurësi Castle',
       locale: OG_LOCALE[locale],
       type: 'article',
-      images: [{ url: HERO_IMAGE_URL, width: 1200, height: 630, alt: 'Lëkurësi Castle above Sarandë, Albania' }],
+      images: [image],
     },
     twitter: {
       card: 'summary_large_image',
       title: content.metaTitle,
       description: content.metaDescription,
-      images: [HERO_IMAGE_URL],
+      images: [image.url],
     },
   };
 }

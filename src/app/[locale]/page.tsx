@@ -25,6 +25,7 @@ import SourcesSection from '@/components/SourcesSection';
 import Footer from '@/components/Footer';
 import JsonLd from '@/components/JsonLd';
 import TopicLinks from '@/components/TopicLinks';
+import NearbyPlaces from '@/components/NearbyPlaces';
 import QuickActions from '@/components/QuickActions';
 import {
   ATTRACTION,
@@ -185,6 +186,7 @@ export default async function HomePage({
         <QuickFacts />
         <QuickActions locale={locale as Locale} />
         <Intro />
+        <NearbyPlaces locale={locale as Locale} />
         <BasicInfo />
         <HoursSection />
         <WeatherSection />

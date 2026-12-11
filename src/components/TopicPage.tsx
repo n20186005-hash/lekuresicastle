@@ -1,3 +1,5 @@
+import Image from 'next/image';
+import { getNearbyPlace } from '@/data/topics/places';
 import JsonLd from './JsonLd';
 import {
   breadcrumbSchema,
@@ -9,6 +11,7 @@ import {
 } from '@/lib/site';
 import type { Locale } from '@/lib/site';
 import {
+  getTopicContent,
   groupLabel,
   publishedLocales,
   relatedTopics,
@@ -32,6 +35,11 @@ export default function TopicPage({ topic, content, locale }: Props) {
   const hubUrl = localeUrl(locale, HUB_PATH);
   const related = relatedTopics(topic);
   const published = publishedLocales(topic.slug);
+  const place = getNearbyPlace(topic.slug);
+  const mapUrl = place
+    ? `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(place.mapQuery)}`
+    : MAPS_URL;
+  const isAlbanian = locale === 'sq';
 
   const jsonLd = [
     webPageSchema({ url, name: content.metaTitle, description: content.metaDescription, locale }),
@@ -100,13 +108,13 @@ export default function TopicPage({ topic, content, locale }: Props) {
 
           <div className="flex flex-wrap gap-3 mb-10">
             <a
-              href={MAPS_URL}
+              href={mapUrl}
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 px-5 py-2.5 rounded-lg text-sm font-semibold text-white"
               style={{ background: 'var(--accent)' }}
             >
-              {ui.mapCta}
+              {place ? `${ui.mapCta} · ${place.names[locale]}` : ui.mapCta}
             </a>
             <a
               href={hubUrl}
@@ -116,6 +124,39 @@ export default function TopicPage({ topic, content, locale }: Props) {
               {ui.allGuides}
             </a>
           </div>
+
+          {place && (
+            <>
+              <figure className="mb-8">
+                <Image
+                  src={place.image.path}
+                  alt={place.names[locale]}
+                  width={1120}
+                  height={place.image.height}
+                  unoptimized
+                  className="w-full max-h-96 rounded-xl object-cover"
+                />
+                <figcaption className="mt-2 text-xs" style={{ color: 'var(--text-muted)' }}>
+                  <a href={place.image.source} className="underline">{place.image.credit}</a>
+                  {' · '}
+                  <a className="underline" href={place.image.license === 'CC0 1.0'
+                    ? 'https://creativecommons.org/publicdomain/zero/1.0/'
+                    : 'https://creativecommons.org/licenses/by-sa/4.0/'}>{place.image.license}</a>
+                  {' · '}
+                  {isAlbanian ? 'Foto e përshtatur për ueb' : 'Photo adapted for the web'}
+                </figcaption>
+              </figure>
+              <section className="rounded-xl p-6 mb-10" style={{ background: 'var(--bg-secondary)', border: '1px solid var(--border-color)' }} aria-labelledby="place-management">
+                <h2 id="place-management" className="font-display text-2xl font-semibold mb-3">
+                  {isAlbanian ? `Rreth vendit: ${place.names.sq}` : `About ${place.names.en}`}
+                </h2>
+                <p className="leading-relaxed mb-3">{isAlbanian ? place.authority.sq : place.authority.en}</p>
+                <a href={place.authority.source} className="text-sm underline" style={{ color: 'var(--accent)' }}>
+                  {isAlbanian ? 'Burimi për administrimin' : 'Source for site management'}
+                </a>
+              </section>
+            </>
+          )}
 
           {content.sections.map((section, index) => (
             <section key={index} className="mb-10">
@@ -130,6 +171,11 @@ export default function TopicPage({ topic, content, locale }: Props) {
                   {paragraph}
                 </p>
               ))}
+              {section.steps && (
+                <ol className="list-decimal pl-5 space-y-2 leading-relaxed" style={{ color: 'var(--text-secondary)' }}>
+                  {section.steps.map((step) => <li key={step}>{step}</li>)}
+                </ol>
+              )}
               {section.bullets && section.bullets.length > 0 && (
                 <ul className="space-y-2 mb-2">
                   {section.bullets.map((bullet, bIndex) => (
@@ -175,23 +221,37 @@ export default function TopicPage({ topic, content, locale }: Props) {
               {related.map((item) => {
                 const itemLocales = publishedLocales(item.slug);
                 const itemLocale: Locale = itemLocales.includes(locale) ? locale : 'en';
+                const itemContent = getTopicContent(item.slug, itemLocale) ?? item.en;
                 return (
                   <a
                     key={item.slug}
                     href={localeUrl(itemLocale, `/${item.slug}`)}
+                    hrefLang={itemLocale}
+                    lang={itemLocale !== locale ? itemLocale : undefined}
                     className="block rounded-xl p-5 transition-colors"
                     style={{ background: 'var(--bg-secondary)', border: '1px solid var(--border-color)' }}
                   >
                     <h3 className="font-display text-lg font-semibold mb-2" style={{ color: 'var(--text-primary)' }}>
-                      {item.en.cardTitle}
+                      {itemContent.cardTitle}{itemLocale !== locale && isAlbanian ? ' (anglisht)' : ''}
                     </h3>
                     <p className="text-sm leading-relaxed" style={{ color: 'var(--text-secondary)' }}>
-                      {item.en.cardText}
+                      {itemContent.cardText}
                     </p>
                   </a>
                 );
               })}
             </div>
+          </section>
+        )}
+
+        {place && (
+          <section className="mb-12" aria-labelledby="place-map">
+            <h2 id="place-map" className="font-display text-2xl font-semibold mb-3">
+              {isAlbanian ? 'Vendndodhja dhe harta' : 'Location and map'}
+            </h2>
+            <a href={mapUrl} target="_blank" rel="noopener noreferrer" className="underline" style={{ color: 'var(--accent)' }}>
+              {place.names[locale]} · {ui.mapCta}
+            </a>
           </section>
         )}
 
