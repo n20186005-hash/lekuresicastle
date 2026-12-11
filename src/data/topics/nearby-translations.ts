@@ -708,7 +708,7 @@ export const NEARBY_TRANSLATIONS: Record<'zh' | 'it' | 'fr', Record<string, Topi
 export const NEARBY_AUTHORITIES: Record<'zh' | 'it' | 'fr', Record<string, string>> = {
   "zh": {
     "nearby/saranda-promenade": "萨兰达市政府是公共滨水区的地方主管机关，阿尔巴尼亚发展基金负责过纳伊姆·弗拉舍里步道的城市更新工程。",
-    "nearby/monastery-of-forty-saints": "发洛拉地区文化遗产管理局（DRTK Vlorë）公布到访安排。修道院列入国家一级文化遗产名录，供奉的四十殉道者与萨兰达地名有关。",
+    "nearby/monastery-of-forty-saints": "弗洛拉地区文化遗产管理局（DRTK Vlorë）公布到访安排。修道院列入国家一级文化遗产名录，供奉的四十殉道者与萨兰达地名有关。",
     "nearby/ksamil": "卡萨米尔归萨兰达市管辖。阿尔巴尼亚国土发展机构发布的布局图划定了海滩服务点，设施由各经营方负责。",
     "nearby/butrint-national-park": "布特林特管理基金会负责考古遗址的游览管理。基金会由阿尔巴尼亚文化部在阿尔巴尼亚—美国发展基金会支持下于 2021 年设立。"
   },

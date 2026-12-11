@@ -3,6 +3,7 @@ import type { ReactNode } from 'react';
 import { getTopicContent, publishedLocales, relatedTopics, type Topic, type TopicSection, type TopicTranslation } from '@/data/topics';
 import { NEARBY_PLACES, getNearbyPlace } from '@/data/topics/places';
 import { NEARBY_AUTHORITIES } from '@/data/topics/nearby-translations';
+import { nearbyRelatedTitles, nearbySourceTitles, targetLanguageLabels } from '@/data/topics/nearby-link-labels';
 import { NEARBY_TAGLINES, NEARBY_UPDATED, NEARBY_VISITS } from '@/data/topics/nearby-visit';
 import { localeUrl, SOURCES, type Locale } from '@/lib/site';
 
@@ -137,8 +138,16 @@ export default function NearbyGuide({ place, topic, content, locale }: Props) {
         <ul className="space-y-2">
           {relatedTopics(topic).filter((item) => !NEARBY_VISITS[item.slug]).map((item) => {
             const target = publishedLocales(item.slug).includes(locale) ? locale : 'en';
-            const translated = getTopicContent(item.slug, target) ?? item.en;
-            return <li key={item.slug}><a href={localeUrl(target, `/${item.slug}`)} hrefLang={target} lang={target} className="underline">{translated.cardTitle}{target !== locale && ` · ${languageNames[target]}`}</a></li>;
+            const title = getTopicContent(item.slug, locale)?.cardTitle
+              ?? (locale !== 'en' ? nearbyRelatedTitles[item.slug]?.[locale] : undefined);
+            return (
+              <li key={item.slug}>
+                <a href={localeUrl(target, `/${item.slug}`)} hrefLang={target} className="underline">
+                  {title ?? <span lang={target}>{item.en.cardTitle}</span>}
+                  {target !== locale && ` · ${targetLanguageLabels[locale]}`}
+                </a>
+              </li>
+            );
           })}
         </ul>
       </Section>
@@ -146,7 +155,8 @@ export default function NearbyGuide({ place, topic, content, locale }: Props) {
         <ul className="space-y-2">
           {topic.sources.map((key) => {
             const source = SOURCES[key];
-            return <li key={key}><a href={source.url} className="underline" lang="en">{source.label}</a></li>;
+            const title = locale === 'en' ? source.label : nearbySourceTitles[key]?.[locale];
+            return <li key={key}><a href={source.url} className="underline" lang={title ? undefined : 'en'}>{title ?? source.label}</a></li>;
           })}
         </ul>
         <p><time dateTime={NEARBY_UPDATED}>{reviewed}</time></p>
