@@ -40,13 +40,13 @@ export const NEARBY_PLACES: Place[] = [
     authority: {
       en: 'The Regional Directorate of Cultural Heritage in Vlorë (DRTK Vlorë) publishes visiting arrangements for the ruins. The national heritage register lists the monastery as a category I monument in Sarandë. Its dedication to the Forty Martyrs of Sebaste is connected with the name of the city.',
       sq: 'Drejtoria Rajonale e Trashëgimisë Kulturore Vlorë (DRTK Vlorë) publikon rregullat e vizitës në rrënoja. Regjistri kombëtar i trashëgimisë e rendit manastirin si monument të kategorisë I në Sarandë. Kushtimi ndaj Dyzet Martirëve të Sebastes lidhet me emrin e qytetit.',
-      source: 'https://oranews.tv/newsmobile/1196635/',
+      source: 'https://drtkvlore.com/en/manastiri-i-40-shenjtoreve/',
     },
   },
   {
     slug: 'nearby/ksamil',
     names: { en: 'Ksamil Beach', sq: 'Plazhi i Ksamilit', zh: '卡萨米尔海滩', it: 'Spiaggia di Ksamil', fr: 'Plage de Ksamil' },
-    mapQuery: 'Ksamil Beach, Ksamil, Sarandë, Albania',
+    mapQuery: 'Ksamil Beach, Q2H4+MPQ, Ksamil, Sarandë, Albania',
     image: {
       path: '/nearby/ksamil.jpg',
       height: 843,

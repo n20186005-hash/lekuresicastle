@@ -9,6 +9,8 @@ import { NEARBY_TOPICS } from './nearby';
 import { AUDIENCE_TOPICS } from './audiences';
 import { COMPARE_TOPICS } from './compare';
 import { SQ_CONTENT } from './sq';
+import { NEARBY_TRANSLATIONS } from './nearby-translations';
+import { nearbyFaq } from './nearby-faq';
 
 /** The 36 long-tail guides. Add an entry here and the routes, hub, sitemap and
  *  homepage links pick it up automatically. */
@@ -38,6 +40,9 @@ export function publishedLocales(slug: string): Locale[] {
   if (!topic) return [];
   const result: Locale[] = ['en'];
   if (SQ_SLUGS.has(slug)) result.push('sq');
+  for (const locale of ['zh', 'it', 'fr'] as const) {
+    if (NEARBY_TRANSLATIONS[locale][slug]) result.push(locale);
+  }
   return result;
 }
 
@@ -45,9 +50,12 @@ export function publishedLocales(slug: string): Locale[] {
 export function getTopicContent(slug: string, locale: Locale): TopicTranslation | null {
   const topic = TOPIC_MAP.get(slug);
   if (!topic) return null;
-  if (locale === 'en') return topic.en;
-  if (locale === 'sq') return SQ_CONTENT[slug] ?? null;
-  return null;
+  const content = locale === 'en' ? topic.en
+    : locale === 'sq' ? SQ_CONTENT[slug]
+    : NEARBY_TRANSLATIONS[locale][slug];
+  if (!content) return null;
+  const extraFaqs = nearbyFaq(slug, locale);
+  return extraFaqs.length ? { ...content, faqs: [...content.faqs, ...extraFaqs] } : content;
 }
 
 export function topicIsPublished(slug: string, locale: Locale): boolean {

@@ -1,5 +1,6 @@
 import type { MetadataRoute } from 'next';
 import { routing } from '@/i18n/routing';
+import { NEARBY_UPDATED, NEARBY_VISITS } from '@/data/topics/nearby-visit';
 import { allTopicRoutes, getTopic, HUB_PATH, publishedLocales } from '@/data/topics';
 import {
   CHECKED_DATE,
@@ -12,6 +13,7 @@ import {
 /** Only canonical, actually published URLs are listed. */
 export default function sitemap(): MetadataRoute.Sitemap {
   const lastModified = new Date(CHECKED_DATE);
+  const nearbyModified = new Date(NEARBY_UPDATED);
   const entries: MetadataRoute.Sitemap = [];
 
   const sharedPages = [
@@ -25,7 +27,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     for (const page of sharedPages) {
       entries.push({
         url: localeUrl(locale as Locale, page.path),
-        lastModified,
+        lastModified: page.path === '' ? nearbyModified : lastModified,
         changeFrequency: page.path === '' ? 'weekly' : 'yearly',
         priority: page.priority,
         alternates: { languages: sharedPathLanguages(page.path) },
@@ -50,7 +52,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     const path = `/${slug}`;
     entries.push({
       url: localeUrl(locale, path),
-      lastModified,
+      lastModified: NEARBY_VISITS[slug] ? nearbyModified : lastModified,
       changeFrequency: 'monthly',
       priority,
       alternates: { languages: topicLanguages(path, publishedLocales(slug)) },
