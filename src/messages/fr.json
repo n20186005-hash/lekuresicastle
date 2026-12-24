@@ -245,7 +245,7 @@
   "facilities": {
     "title": "Services et équipements",
     "subtitle": "Ce que vous trouverez et ce que vous ne trouverez pas au château — des toilettes au parking, en passant par la restauration, le carburant et l'hébergement.",
-    "note": "En tant que plateforme indépendante d'information à but non lucratif, nous ne listons que les types de services et ne recommandons jamais d'entreprises commerciales spécifiques.",
+    "note": "En tant que plateforme indépendante d'information, nous ne listons que les types de services et ne recommandons jamais d'entreprises commerciales spécifiques.",
     "items": [
       {
         "id": "wc",
