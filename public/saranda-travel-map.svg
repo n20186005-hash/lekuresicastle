@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 500">
+<rect width="420" height="500" fill="#bfe6e4"/>
+<path fill="#faf2d8" d="M0 0H420V500H207Q187 481 152 475T108 439L91 392Q130 359 126 322L173 236Q209 208 165 181Q91 134 0 201Z"/>
+<g fill="none" stroke="#bfd4a4" stroke-width="6" stroke-linecap="round">
+<path d="M207 66l18 -19 20 19m-28 1 12 -10 12 10M315 214l32 -33 41 33M334 219l16 -17 15 17M280 406l38 -38 40 38M302 409l16 -17 20 17"/>
+</g>
+<path fill="#8ccdc9" d="M202 367Q175 331 223 297T277 337Q262 375 237 399L200 438L169 454 142 450 174 444 199 421Z"/>
+<g fill="#faf2d8"><ellipse cx="58" cy="381" rx="11" ry="5"/><ellipse cx="72" cy="363" rx="7" ry="5"/><ellipse cx="47" cy="363" rx="5" ry="4"/></g>
+<g font-family="Georgia,serif" font-size="17" fill="#163637" font-weight="bold">
+<text x="12" y="90">Sarandë</text><text x="276" y="166">Lëkurësi</text>
+<text x="264" y="24">Finiq</text><text x="310" y="97">Mesopotam</text>
+<text x="13" y="339">Ksamil</text><text x="262" y="457">Butrint</text>
+<text x="27" y="30">N</text><path d="M34 36l-8 26 8-6 8 6Z"/>
+</g>
+<g fill="none" stroke-width="4" stroke-linecap="round" stroke-dasharray="6 7">
+<path stroke="#993823" d="M105 111L137 147 245 164"/>
+<path stroke="#146742" d="M150 426L196 425 174 388"/>
+<path stroke="#175aa0" d="M245 196Q175 224 130 391L120 432 97 389"/>
+<path stroke="#752b86" d="M36 155L81 143 144 180"/>
+<path stroke="#815303" d="M259 87L291 49 374 58"/>
+</g>
+<g transform="translate(105 111)"><circle r="15" fill="#993823" stroke="white" stroke-width="2"/><text text-anchor="middle" y="5" font-family="sans-serif" font-size="14" font-weight="bold" fill="white">A1</text></g>
+<g transform="translate(137 147)"><circle r="15" fill="#993823" stroke="white" stroke-width="2"/><text text-anchor="middle" y="5" font-family="sans-serif" font-size="14" font-weight="bold" fill="white">A2</text></g>
+<g transform="translate(245 164)"><circle r="15" fill="#993823" stroke="white" stroke-width="2"/><text text-anchor="middle" y="5" font-family="sans-serif" font-size="14" font-weight="bold" fill="white">A3</text></g>
+<g transform="translate(150 426)"><circle r="15" fill="#146742" stroke="white" stroke-width="2"/><text text-anchor="middle" y="5" font-family="sans-serif" font-size="14" font-weight="bold" fill="white">B1</text></g>
+<g transform="translate(196 425)"><circle r="15" fill="#146742" stroke="white" stroke-width="2"/><text text-anchor="middle" y="5" font-family="sans-serif" font-size="14" font-weight="bold" fill="white">B2</text></g>
+<g transform="translate(174 388)"><circle r="15" fill="#146742" stroke="white" stroke-width="2"/><text text-anchor="middle" y="5" font-family="sans-serif" font-size="14" font-weight="bold" fill="white">B3</text></g>
+<g transform="translate(245 196)"><circle r="15" fill="#175aa0" stroke="white" stroke-width="2"/><text text-anchor="middle" y="5" font-family="sans-serif" font-size="14" font-weight="bold" fill="white">C1</text></g>
+<g transform="translate(120 432)"><circle r="15" fill="#175aa0" stroke="white" stroke-width="2"/><text text-anchor="middle" y="5" font-family="sans-serif" font-size="14" font-weight="bold" fill="white">C2</text></g>
+<g transform="translate(97 389)"><circle r="15" fill="#175aa0" stroke="white" stroke-width="2"/><text text-anchor="middle" y="5" font-family="sans-serif" font-size="14" font-weight="bold" fill="white">C3</text></g>
+<g transform="translate(36 155)"><circle r="15" fill="#752b86" stroke="white" stroke-width="2"/><text text-anchor="middle" y="5" font-family="sans-serif" font-size="14" font-weight="bold" fill="white">D1</text></g>
+<g transform="translate(81 143)"><circle r="15" fill="#752b86" stroke="white" stroke-width="2"/><text text-anchor="middle" y="5" font-family="sans-serif" font-size="14" font-weight="bold" fill="white">D2</text></g>
+<g transform="translate(144 180)"><circle r="15" fill="#752b86" stroke="white" stroke-width="2"/><text text-anchor="middle" y="5" font-family="sans-serif" font-size="14" font-weight="bold" fill="white">D3</text></g>
+<g transform="translate(259 87)"><circle r="15" fill="#815303" stroke="white" stroke-width="2"/><text text-anchor="middle" y="5" font-family="sans-serif" font-size="14" font-weight="bold" fill="white">E1</text></g>
+<g transform="translate(291 49)"><circle r="15" fill="#815303" stroke="white" stroke-width="2"/><text text-anchor="middle" y="5" font-family="sans-serif" font-size="14" font-weight="bold" fill="white">E2</text></g>
+<g transform="translate(374 58)"><circle r="15" fill="#815303" stroke="white" stroke-width="2"/><text text-anchor="middle" y="5" font-family="sans-serif" font-size="14" font-weight="bold" fill="white">E3</text></g>
+</svg>

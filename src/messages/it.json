@@ -121,39 +121,12 @@
     ]
   },
   "weather": {
-    "title": "Meteo e Orari del Tramonto",
-    "subtitle": "Condizioni in tempo reale sopra Saranda — controlla prima di salire sulla collina.",
-    "current": "Condizioni Attuali",
-    "temp": "Temperatura",
-    "feelsLike": "Percepiti",
-    "wind": "Vento",
-    "humidity": "Umidità",
-    "sunrise": "Alba",
+    "title": "Meteo e tramonto",
+    "subtitle": "Prima di salire al castello, controlla la data del bollettino e cerca la zona di Valona (Vlorë). Le previsioni riguardano la regione e non la singola collina.",
+    "bulletin": "Consulta il bollettino IGEO su meteo e rischi naturali (in albanese)",
+    "external": "Questa pagina non richiede automaticamente dati meteo. Aprendo il link, il sito dell’Istituto di geoscienze albanese riceve il tuo indirizzo IP e informazioni sul browser.",
     "sunset": "Tramonto",
-    "sunsetTip": "Arriva 45–60 minuti prima del tramonto per cogliere l'ora dorata su Corfù.",
-    "forecast": "Previsioni a 7 Giorni",
-    "precip": "Precipitazioni",
-    "precipNone": "Asciutto",
-    "rainChance": "Probabilità di pioggia",
-    "umbrellaYes": "Oggi è probabile la pioggia — porta un ombrello o un leggero impermeabile per la cima.",
-    "umbrellaNo": "Nessuna pioggia prevista oggi — buone condizioni per la salita e il punto panoramico.",
-    "loading": "Caricamento meteo in tempo reale…",
-    "error": "Il meteo in tempo reale è temporaneamente non disponibile — controlla le previsioni locali del giorno.",
-    "updated": "Meteo in tempo reale, aggiornato a tutte le ore",
-    "conditions": {
-      "clear": "Cielo sereno",
-      "mainlyClear": "Prevalentemente sereno",
-      "partlyCloudy": "Parzialmente nuvoloso",
-      "overcast": "Nuvoloso",
-      "fog": "Nebbia",
-      "drizzle": "Pioggia debole",
-      "rain": "Pioggia",
-      "freezingRain": "Pioggia gelata",
-      "snow": "Neve",
-      "showers": "Rovesci di pioggia",
-      "snowShowers": "Rovesci di neve",
-      "thunderstorm": "Temporale"
-    }
+    "sunsetTip": "Arriva 45–60 minuti prima del tramonto per cogliere l'ora dorata su Corfù."
   },
   "faq": {
     "title": "Domande Frequenti",
@@ -513,6 +486,10 @@
       {
         "heading": "Sicurezza e Protezione dei Dati",
         "content": "Ci impegniamo a proteggere la sicurezza dei tuoi dati privati e non venderemo, affitteremo o scambieremo i tuoi dati di navigazione con organizzazioni commerciali terze."
+      },
+      {
+        "heading": "Link di affiliazione a Viator",
+        "content": "Potremmo ricevere una commissione se prenoti tramite un link promozionale a Viator. Facendo clic sul link, potresti trasmettere a Viator l’identificativo della campagna, il tuo indirizzo IP e informazioni sul dispositivo e sul browser. Viator gestisce le prenotazioni sul proprio sito e può impostare o leggere cookie su quel sito. Non controlliamo i cookie di Viator."
       }
     ]
   },

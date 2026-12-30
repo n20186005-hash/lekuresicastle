@@ -161,6 +161,9 @@ export default function NearbyGuide({ place, topic, content, locale }: Props) {
         </ul>
         <p><time dateTime={NEARBY_UPDATED}>{reviewed}</time></p>
       </Section>
+      <p><a className="underline" href={localeUrl(locale, '/saranda-travel-map')}>
+        {{ en: 'Sarandë travel map', sq: 'Harta e Sarandës', it: 'Mappa di Saranda', fr: 'Carte de Saranda', zh: '萨兰达旅行地图' }[locale]}
+      </a></p>
       <nav aria-label={ui.languages} className="flex flex-wrap gap-4 text-sm">
         <a className="underline" href={home}>{ui.home}</a>
         {publishedLocales(topic.slug).map((language) => (

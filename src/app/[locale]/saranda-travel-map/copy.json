@@ -1,0 +1,647 @@
+{
+  "en": {
+    "title": "Sarandë travel map · Five routes from the bay",
+    "description": "Choose a castle sunset, a wetland walk or a short family outing. Compare five routes from Sarandë with travel times, costs and return plans.",
+    "intro": "Each letter is a separate outing from central Sarandë. Start with the time you must be back. Choose D before a ferry, A for the last light or B for a morning under the trees.",
+    "caption": "Schematic · north up · city and park enlarged",
+    "sources": "Visitor information",
+    "home": "Home",
+    "routes": "Routes",
+    "faq": "Questions",
+    "min": "min",
+    "h": "h",
+    "offer": "Optional paid transport and guide for up to six people. Allow about 20 min at the castle, 2 h at Butrint and 45 min at Laguna Beach. Butrint admission is extra. Check language and fees. Meals, swimming and castle interiors are not guaranteed.",
+    "disclosure": "We may earn a commission if you book through this link.",
+    "book": "View the tour on Viator",
+    "trips": [
+      {
+        "name": "Bay to battlements",
+        "plan": "Go late in the afternoon. Arrange a return taxi before going uphill and allow 15–30 min downhill. Reserve only if you want a dinner table.",
+        "stops": [
+          [
+            "Synagogue ruins",
+            "Start on the town side of the site. Trace the outline from the public street for free, without counting on entry."
+          ],
+          [
+            "Naim Frashëri promenade",
+            "Walk down to the free waterfront and look back at the hillside streets before meeting your driver."
+          ],
+          [
+            "Lëkurësi Castle",
+            "Take a taxi. Look west towards Corfu from open ground and leave the rough walls alone."
+          ]
+        ]
+      },
+      {
+        "name": "Water and woodland",
+        "plan": "Leave early for Butrint. Buy the park ticket at the gate or save the online PDF. Follow the marked circuit between these pauses. Allow 40–60 min for the exit and 30–60 min back by car.",
+        "stops": [
+          [
+            "Ancient theatre",
+            "Drive via SH81 and walk in. Notice the water at the foot of the seating from the path."
+          ],
+          [
+            "Water Gate",
+            "Walk past the baptistery. Look for the meeting of masonry and channel vegetation from inside the park."
+          ],
+          [
+            "Lake Gate",
+            "Continue past the basilica. Listen for birds from the trail. The same park ticket covers all three stops."
+          ]
+        ]
+      },
+      {
+        "name": "Castle to islands",
+        "plan": "For a beach afternoon after the ruins, leave by car in the morning. Break for lunch and keep 30–50 min for the drive back. Confirm charges before settling on the beach.",
+        "stops": [
+          [
+            "Lëkurësi Castle",
+            "Drive up to the usually free public lookout. Trace the coast south from here."
+          ],
+          [
+            "Butrint",
+            "Descend and follow SH81 beyond Ksamil. Buy a park ticket and take the trail towards the channel."
+          ],
+          [
+            "Laguna Beach, Ksamil",
+            "Drive back north and watch the islands from the bay. Loungers and boats cost extra."
+          ]
+        ]
+      },
+      {
+        "name": "Little feet on the bay",
+        "plan": "Walk out in the cool morning. No bookings. Turn back at the first sign of tiredness and allow 15–25 min to retrace your steps.",
+        "stops": [
+          [
+            "Ferry port",
+            "Spot boats from the free public street outside the terminal."
+          ],
+          [
+            "Naim Frashëri promenade",
+            "Walk east on the paving. Find a bench and count the boats that have moved."
+          ],
+          [
+            "Sarandë public beach",
+            "Walk down to the free pebble strip. Keep the stroller on the paving and children within reach."
+          ]
+        ]
+      },
+      {
+        "name": "Beyond the ridge",
+        "plan": "For countryside views, hire a driver for the morning including the return. Allow 25–45 min back. Check Finiq opening days first, especially on Mondays outside summer.",
+        "stops": [
+          [
+            "Finiq village",
+            "Drive inland. Look up at the ancient ridge from a public village street, away from private fields."
+          ],
+          [
+            "Phoenice archaeological park",
+            "Continue uphill by car. Check admission at the gate and follow the paths for a view back over the fields."
+          ],
+          [
+            "St Nicholas, Mesopotam",
+            "Drive to the monastery approach. Plan for an exterior view. Ask locally about access and fees before entering and cover shoulders and knees."
+          ]
+        ]
+      }
+    ],
+    "tips": [
+      "Planning notes",
+      "Times in minutes are allowances for travel → stay, without queues. In July and August leave extra time on SH81. Carry lek for small payments, check card acceptance, save maps, ID and insurance copies offline and check entry rules for your passport. Police 112."
+    ],
+    "questions": [
+      [
+        "Does the castle require a meal?",
+        "Public viewpoints normally have free access. Terrace tables, drinks and meals are separate. Check signs for event restrictions."
+      ],
+      [
+        "Can I reach Butrint without a car?",
+        "The park lists seasonal buses via Ksamil. Confirm the last return locally before leaving and add waiting time."
+      ],
+      [
+        "Which route works with a stroller?",
+        "Stay on D’s paving. The beach is pebbly and the archaeological trails have uneven ground."
+      ],
+      [
+        "Can I fit B into a ferry stop?",
+        "Only with a confirmed ride both ways and time for check-in. If the return is uncertain, stay on the waterfront."
+      ]
+    ]
+  },
+  "sq": {
+    "title": "Harta e Sarandës · Pesë itinerare nga gjiri",
+    "description": "Zgjidh perëndimin në kala, ligatinat ose një shëtitje me fëmijët. Krahaso kohën, shpenzimet dhe kthimin për pesë itinerare nga Saranda.",
+    "intro": "Çdo shkronjë tregon një dalje më vete nga qendra e Sarandës. Nisu nga ora kur duhet të kthehesh. Zgjidh D para tragetit, A për dritën e fundit ose B për një mëngjes mes pemëve.",
+    "caption": "Skicë · veriu lart · qyteti dhe parku të zmadhuar",
+    "sources": "Informacion për vizitorët",
+    "home": "Kreu",
+    "routes": "Itineraret",
+    "faq": "Pyetje",
+    "min": "min",
+    "h": "orë",
+    "offer": "Mundësi me pagesë me udhërrëfyes dhe transport për deri në 6 veta. Kalaja rreth 20 min, Butrinti 2 orë dhe Laguna Beach 45 min. Bileta e Butrintit nuk përfshihet. Verifiko gjuhën dhe tarifat. Ushqimi, noti dhe hyrja brenda kalasë nuk garantohen.",
+    "disclosure": "Mund të marrim komision nëse rezervon përmes kësaj lidhjeje.",
+    "book": "Shiko ofertën në Viator",
+    "trips": [
+      {
+        "name": "Nga qyteti te muret e kalasë",
+        "plan": "Nisu pasdite vonë. Cakto taksinë e kthimit para ngjitjes dhe lër 15–30 minuta për zbritjen. Rezervo tavolinë vetëm nëse do të darkosh.",
+        "stops": [
+          [
+            "Rrënojat e sinagogës",
+            "Fillo nga ana e qytetit. Dallo konturet falas nga rruga publike, pa e kushtëzuar vizitën me hyrjen brenda."
+          ],
+          [
+            "Shëtitorja Naim Frashëri",
+            "Zbrit në këmbë te shëtitorja pa pagesë. Vështro rrugicat që ngjiten në kodër para se të takosh shoferin."
+          ],
+          [
+            "Kalaja e Lëkurësit",
+            "Ngjitu me taksi. Shiko drejt Korfuzit në perëndim nga sheshi i hapur dhe shmang muret e pabarabarta."
+          ]
+        ]
+      },
+      {
+        "name": "Uji dhe pylli",
+        "plan": "Nisu herët për në Butrint. Bli biletën në hyrje ose ruaje biletën elektronike në PDF. Ndiq shtegun e shënuar mes ndalesave. Lër 40–60 minuta deri në dalje dhe 30–60 minuta për kthimin me makinë.",
+        "stops": [
+          [
+            "Teatri antik",
+            "Ndiq SH81 me makinë dhe hyr në këmbë. Nga shtegu vëzhgo ujin në rrëzë të shkallareve."
+          ],
+          [
+            "Porta e Ujit",
+            "Kalo pranë pagëzimores në këmbë. Nga brenda parkut shiko bimësinë e kanalit pranë mureve."
+          ],
+          [
+            "Porta e Liqenit",
+            "Vazhdo përtej bazilikës. Dëgjo zogjtë nga shtegu. Të tria ndalesat përfshihen në biletën e parkut."
+          ]
+        ]
+      },
+      {
+        "name": "Nga kalaja tek ishujt",
+        "plan": "Për ata që duan detin pas rrënojave. Nisu me makinë në mëngjes, bëj pushim për drekë dhe lër 30–50 minuta për kthimin. Pyet për çmimet para se të ulesh në plazh.",
+        "stops": [
+          [
+            "Kalaja e Lëkurësit",
+            "Ngjitu me makinë te pika publike e vrojtimit, zakonisht falas. Ndiq me sy bregun drejt jugut."
+          ],
+          [
+            "Butrint",
+            "Zbrit dhe ndiq SH81 përtej Ksamilit. Bli biletën e parkut dhe ndiq shtegun drejt kanalit."
+          ],
+          [
+            "Laguna Beach, Ksamil",
+            "Kthehu me makinë drejt veriut dhe shiko ishujt nga gjiri. Shezlongët dhe varkat paguhen veç."
+          ]
+        ]
+      },
+      {
+        "name": "Hapa të vegjël buzë gjirit",
+        "plan": "Ec në freskinë e mëngjesit. Nuk duhet rezervim. Kthehu sapo fëmijët të lodhen dhe lër 15–25 minuta për kthimin në të njëjtën rrugë.",
+        "stops": [
+          [
+            "Porti i trageteve",
+            "Shiko anijet falas nga rruga publike jashtë terminalit."
+          ],
+          [
+            "Shëtitorja Naim Frashëri",
+            "Ec drejt lindjes në pjesën e shtruar. Gjej një stol dhe numëro varkat që kanë ndryshuar vend."
+          ],
+          [
+            "Plazhi publik i Sarandës",
+            "Zbrit në këmbë te plazhi pa pagesë me guralecë. Mbaje karrocën në shëtitore dhe fëmijët pranë vetes."
+          ]
+        ]
+      },
+      {
+        "name": "Përtej kreshtës",
+        "plan": "Për peizazhe fshati cakto një shofer për paraditen, përfshirë kthimin. Lër 25–45 minuta për kthimin. Kontrollo ditët e hapjes në Finiq, sidomos të hënave jashtë verës.",
+        "stops": [
+          [
+            "Fshati Finiq",
+            "Shko me makinë në brendësi. Nga rruga publike e fshatit ngri sytë drejt kreshtës së qytetit antik, pa hyrë në arat private."
+          ],
+          [
+            "Parku arkeologjik i Finiqit",
+            "Vazhdo përpjetë me makinë. Pyet për tarifën në hyrje dhe ndiq shtigjet për të parë fushat nga lart."
+          ],
+          [
+            "Shën Kolli, Mesopotam",
+            "Shko me makinë pranë manastirit për ta parë nga jashtë. Para hyrjes pyet për orarin dhe tarifën dhe mbulo supet dhe gjunjët."
+          ]
+        ]
+      }
+    ],
+    "tips": [
+      "Para nisjes",
+      "Minutat tregojnë kohën e parashikuar për rrugën → qëndrimin, pa radhët. Në korrik e gusht lër më shumë kohë në SH81. Merr lekë për pagesa të vogla, pyet nëse pranojnë karta, ruaj hartat, dokumentet dhe sigurimin pa internet dhe verifiko kushtet e hyrjes sipas pasaportës. Policia 112."
+    ],
+    "questions": [
+      [
+        "A duhet të ha në kala?",
+        "Pikat publike të vrojtimit zakonisht janë falas. Tavolinat në tarracë, pijet dhe ushqimi ndjekin tarifat e restorantit. Shiko njoftimet për kufizime gjatë aktiviteteve."
+      ],
+      [
+        "A shkohet në Butrint pa makinë?",
+        "Parku njofton për autobusë sezonalë përmes Ksamilit. Verifiko në vend kthimin e fundit para nisjes dhe shto kohën e pritjes."
+      ],
+      [
+        "Cili itinerar vlen për karrocën e fëmijës?",
+        "Qëndro te pjesa e shtruar e D. Plazhi ka guralecë dhe shtigjet arkeologjike janë të pabarabarta."
+      ],
+      [
+        "A kam kohë për B para tragetit?",
+        "Vetëm me vajtje dhe kthim të konfirmuar dhe kohë për procedurat e imbarkimit. Nëse kthimi është i pasigurt, qëndro në shëtitore."
+      ]
+    ]
+  },
+  "it": {
+    "title": "Mappa di Saranda · Cinque itinerari dalla baia",
+    "description": "Scegli il tramonto al castello, le zone umide o una passeggiata in famiglia. Confronta tempi, spese e rientri da Saranda.",
+    "intro": "Ogni lettera indica un’uscita dal centro di Saranda. Parti dall’ora del rientro. Scegli D prima del traghetto, A per le ultime luci o B per una mattina tra gli alberi.",
+    "caption": "Schema · nord in alto · città e parco ingranditi",
+    "sources": "Informazioni utili",
+    "home": "Pagina iniziale",
+    "routes": "Itinerari",
+    "faq": "Domande",
+    "min": "min",
+    "h": "h",
+    "offer": "Alternativa con guida e trasporto a pagamento, fino a 6 persone. Castello circa 20 min, Butrinto 2 h e Laguna Beach 45 min. Ingresso a Butrinto escluso. Verifica lingua e costi. Pasti, bagno e interni del castello non sono garantiti.",
+    "disclosure": "Potremmo ricevere una commissione se prenoti tramite questo link.",
+    "book": "Vedi il tour su Viator",
+    "trips": [
+      {
+        "name": "Dalla città alle mura",
+        "plan": "Parti nel tardo pomeriggio. Concorda il taxi di ritorno prima di salire e calcola 15–30 min per scendere. Prenota solo se vuoi cenare al ristorante.",
+        "stops": [
+          [
+            "Rovine della sinagoga",
+            "Inizia dal lato della città. Osserva il perimetro gratis dalla strada pubblica, senza contare di poter entrare."
+          ],
+          [
+            "Lungomare Naim Frashëri",
+            "Scendi a piedi al lungomare gratuito e osserva le vie che risalgono la collina prima di incontrare l’autista."
+          ],
+          [
+            "Castello di Lëkurësi",
+            "Sali in taxi. Guarda a ovest verso Corfù dallo spiazzo aperto ed evita i muri sconnessi."
+          ]
+        ]
+      },
+      {
+        "name": "Acqua e bosco",
+        "plan": "Parti presto per Butrinto. Acquista il biglietto all’ingresso o salva il PDF online. Segui il circuito segnalato fra le soste. Lascia 40–60 min per raggiungere l’uscita e 30–60 min per tornare in auto.",
+        "stops": [
+          [
+            "Teatro antico",
+            "Percorri la SH81 in auto ed entra a piedi. Dal sentiero osserva l’acqua ai piedi della cavea."
+          ],
+          [
+            "Porta dell’Acqua",
+            "Supera il battistero a piedi. Osserva dal parco il punto in cui le mura incontrano la vegetazione del canale."
+          ],
+          [
+            "Porta del Lago",
+            "Prosegui oltre la basilica e ascolta gli uccelli dal sentiero. Un solo biglietto copre le tre soste."
+          ]
+        ]
+      },
+      {
+        "name": "Dal castello alle isole",
+        "plan": "Per chi vuole il mare dopo le rovine. Parti al mattino in auto, fai una pausa pranzo e lascia 30–50 min per il ritorno. Chiedi i prezzi prima di scegliere il lido.",
+        "stops": [
+          [
+            "Castello di Lëkurësi",
+            "Sali in auto al belvedere pubblico, di norma gratuito. Cerca il profilo della costa a sud."
+          ],
+          [
+            "Butrinto",
+            "Scendi e segui la SH81 oltre Ksamil. Acquista l’ingresso al parco e segui il percorso verso il canale."
+          ],
+          [
+            "Laguna Beach, Ksamil",
+            "Torna in auto a nord e guarda gli isolotti dalla baia. Lettini e barche si pagano a parte."
+          ]
+        ]
+      },
+      {
+        "name": "Piccoli passi sulla baia",
+        "plan": "Cammina al fresco del mattino, senza prenotare. Inverti la marcia ai primi segni di stanchezza e lascia 15–25 min per tornare.",
+        "stops": [
+          [
+            "Porto dei traghetti",
+            "Guarda le navi dalla strada pubblica gratuita fuori dal terminal."
+          ],
+          [
+            "Lungomare Naim Frashëri",
+            "Procedi a est sul lastricato. Trova una panchina e conta quante barche hanno cambiato posto."
+          ],
+          [
+            "Spiaggia pubblica di Saranda",
+            "Scendi a piedi sulla spiaggia libera di ciottoli. Lascia il passeggino sul lastricato e tieni i bambini a portata di mano."
+          ]
+        ]
+      },
+      {
+        "name": "Oltre il crinale",
+        "plan": "Per vedere la campagna prenota un autista per la mattina, ritorno incluso. Calcola 25–45 min al ritorno. Verifica i giorni di apertura di Finiq, soprattutto il lunedì fuori estate.",
+        "stops": [
+          [
+            "Villaggio di Finiq",
+            "Vai in auto nell’entroterra. Cerca il crinale antico da una strada pubblica del paese senza entrare nei campi privati."
+          ],
+          [
+            "Parco archeologico di Fenice",
+            "Sali in auto, verifica il prezzo all’ingresso e segui i sentieri per vedere i campi dall’alto."
+          ],
+          [
+            "San Nicola, Mesopotam",
+            "Raggiungi in auto il monastero per vederlo da fuori. Chiedi orari e tariffe prima di entrare e copri spalle e ginocchia."
+          ]
+        ]
+      }
+    ],
+    "tips": [
+      "Prima di partire",
+      "Minuti stimati per spostamento → sosta, code escluse. A luglio e agosto aggiungi margine sulla SH81. Porta lek per le piccole spese, verifica se accettano carte, salva mappe, documenti e polizza offline e controlla i requisiti per il tuo passaporto. Polizia 112."
+    ],
+    "questions": [
+      [
+        "Devo consumare al castello?",
+        "I belvedere pubblici sono di norma gratuiti. Tavoli in terrazza, bevande e pasti seguono le tariffe del locale. Controlla i cartelli in caso di eventi."
+      ],
+      [
+        "Posso andare a Butrinto senza auto?",
+        "Il parco segnala autobus stagionali via Ksamil. Verifica sul posto l’ultima corsa di ritorno e aggiungi le attese."
+      ],
+      [
+        "Quale giro fare col passeggino?",
+        "Resta sul lastricato di D. La spiaggia ha ciottoli e i sentieri archeologici sono irregolari."
+      ],
+      [
+        "Posso fare B prima del traghetto?",
+        "Solo con trasporti confermati in entrambe le direzioni e tempo per l’imbarco. Se il ritorno è incerto resta sul lungomare."
+      ]
+    ]
+  },
+  "fr": {
+    "title": "Carte de Saranda · Cinq circuits depuis la baie",
+    "description": "Choisissez le coucher du soleil au château, les zones humides ou une balade en famille. Comparez les durées, les frais et les retours à Saranda.",
+    "intro": "Chaque lettre correspond à une sortie depuis le centre de Saranda. Fixez d’abord l’heure du retour. Choisissez D avant le ferry, A aux dernières lueurs ou B pour une matinée sous les arbres.",
+    "caption": "Schéma · nord en haut · ville et parc agrandis",
+    "sources": "Infos pratiques",
+    "home": "Accueil",
+    "routes": "Circuits",
+    "faq": "Questions",
+    "min": "min",
+    "h": "h",
+    "offer": "Option payante avec transport et guide pour 6 personnes maximum. Château environ 20 min, Butrint 2 h et Laguna Beach 45 min. Entrée à Butrint en supplément. Vérifiez la langue et les frais. Repas, baignade et visite intérieure du château ne sont pas garantis.",
+    "disclosure": "Nous pouvons toucher une commission si vous réservez par ce lien.",
+    "book": "Voir le circuit sur Viator",
+    "trips": [
+      {
+        "name": "De la ville aux remparts",
+        "plan": "Partez en fin d’après-midi. Organisez le retour en taxi avant de monter et prévoyez 15 à 30 min pour la descente. Réservez une table seulement pour dîner.",
+        "stops": [
+          [
+            "Vestiges de la synagogue",
+            "Commencez côté ville. Observez les contours gratuitement depuis la rue, sans compter sur une visite intérieure."
+          ],
+          [
+            "Promenade Naim Frashëri",
+            "Descendez à pied sur la promenade publique gratuite. Regardez les rues qui grimpent sur la colline avant de rejoindre le chauffeur."
+          ],
+          [
+            "Château de Lëkurësi",
+            "Montez en taxi. Depuis le terre-plein ouvert, regardez vers Corfou à l’ouest et évitez les murs irréguliers."
+          ]
+        ]
+      },
+      {
+        "name": "Entre eau et forêt",
+        "plan": "Partez tôt pour Butrint. Achetez le billet à l’entrée ou gardez le PDF du billet en ligne. Suivez le circuit balisé entre les pauses. Comptez 40 à 60 min pour rejoindre la sortie et 30 à 60 min de retour en voiture.",
+        "stops": [
+          [
+            "Théâtre antique",
+            "Prenez la SH81 en voiture et entrez à pied. Depuis le sentier, remarquez l’eau au pied des gradins."
+          ],
+          [
+            "Porte de l’Eau",
+            "Dépassez le baptistère à pied. Observez depuis le parc la rencontre entre les pierres et la végétation du canal."
+          ],
+          [
+            "Porte du Lac",
+            "Poursuivez au-delà de la basilique. Écoutez les oiseaux depuis le sentier. Le billet du parc couvre les trois étapes."
+          ]
+        ]
+      },
+      {
+        "name": "Du château aux îles",
+        "plan": "Pour finir à la mer après les ruines, partez le matin en voiture. Prévoyez une pause déjeuner et 30 à 50 min pour rentrer. Demandez les tarifs avant de vous installer à la plage.",
+        "stops": [
+          [
+            "Château de Lëkurësi",
+            "Montez en voiture au point de vue public, généralement gratuit. Suivez du regard le littoral vers le sud."
+          ],
+          [
+            "Butrint",
+            "Redescendez et suivez la SH81 au-delà de Ksamil. Achetez le billet du parc et prenez le chemin vers le canal."
+          ],
+          [
+            "Laguna Beach, Ksamil",
+            "Remontez en voiture vers le nord. Regardez les îlots depuis la baie. Transats et bateaux sont payants."
+          ]
+        ]
+      },
+      {
+        "name": "Petits pas au bord de la baie",
+        "plan": "Marchez à la fraîche le matin, sans réservation. Faites demi-tour dès les premiers signes de fatigue et gardez 15 à 25 min pour revenir.",
+        "stops": [
+          [
+            "Port des ferries",
+            "Observez gratuitement les navires depuis la rue publique devant le terminal."
+          ],
+          [
+            "Promenade Naim Frashëri",
+            "Marchez vers l’est sur le dallage. Trouvez un banc et comptez les bateaux qui ont changé de place."
+          ],
+          [
+            "Plage publique de Saranda",
+            "Descendez à pied sur les galets en accès libre. Gardez la poussette sur le dallage et les enfants à portée de main."
+          ]
+        ]
+      },
+      {
+        "name": "Au-delà de la crête",
+        "plan": "Pour voir la campagne, réservez un chauffeur pour la matinée, retour compris. Gardez 25 à 45 min pour rentrer. Vérifiez les jours d’ouverture de Finiq, surtout le lundi hors saison estivale.",
+        "stops": [
+          [
+            "Village de Finiq",
+            "Roulez vers l’intérieur des terres. Repérez la crête antique depuis une rue publique du village sans traverser les champs privés."
+          ],
+          [
+            "Parc archéologique de Phœnicè",
+            "Montez en voiture. Vérifiez le tarif à l’entrée et suivez les sentiers qui dominent les champs."
+          ],
+          [
+            "Saint-Nicolas, Mesopotam",
+            "Rejoignez les abords du monastère en voiture pour voir l’extérieur. Renseignez-vous sur les horaires et tarifs avant d’entrer et couvrez épaules et genoux."
+          ]
+        ]
+      }
+    ],
+    "tips": [
+      "Avant de partir",
+      "Minutes prévues pour trajet → visite, hors files. En juillet et août prenez de la marge sur la SH81. Prévoyez des leks pour les petits achats, vérifiez si la carte est acceptée, gardez cartes, papiers et assurance hors ligne et consultez les formalités selon votre passeport. Police 112."
+    ],
+    "questions": [
+      [
+        "Faut-il consommer au château ?",
+        "Les points de vue publics sont généralement gratuits. Les tables en terrasse, boissons et repas dépendent des tarifs du restaurant. Vérifiez les restrictions affichées lors des événements."
+      ],
+      [
+        "Peut-on aller à Butrint sans voiture ?",
+        "Le parc indique des bus saisonniers via Ksamil. Vérifiez sur place le dernier retour avant le départ et ajoutez le temps d’attente."
+      ],
+      [
+        "Quel circuit avec une poussette ?",
+        "Restez sur le dallage de D. La plage est en galets et les chemins archéologiques sont irréguliers."
+      ],
+      [
+        "Puis-je faire B avant le ferry ?",
+        "Seulement avec un aller-retour confirmé et du temps pour les formalités d’embarquement. En cas de doute, restez sur la promenade."
+      ]
+    ]
+  },
+  "zh": {
+    "title": "萨兰达旅行地图 · 从海湾出发的五条路线",
+    "description": "想上城堡看落日、去湿地散步，还是带孩子等船？对照萨兰达五条路线的交通、停留时间与费用，选好回程方案。",
+    "intro": "每个字母代表一次从萨兰达市中心出发的独立行程。先定最晚回程时间。等船选 D，看夕阳选 A，想在树荫下度过上午选 B。",
+    "caption": "方位示意 · 上北 · 城区与园区放大",
+    "sources": "实用来源",
+    "home": "首页",
+    "routes": "路线",
+    "faq": "常见问题",
+    "min": "分钟",
+    "h": "小时",
+    "offer": "也可选含交通和导览的付费团，最多 6 人。古堡约 20 分钟，布特林特约 2 小时，拉古纳海滩约 45 分钟。布特林特门票另付。请核对导览语言和费用，餐食、下水游泳和城堡内部参观均无保证。",
+    "disclosure": "通过此链接预订，我们可能获得佣金。",
+    "book": "在 Viator 查看行程",
+    "trips": [
+      {
+        "name": "从古城到城堡",
+        "plan": "傍晚前出发。上山前约好回程出租车，下山留 15–30 分钟。想在餐厅吃晚饭再订桌。",
+        "stops": [
+          [
+            "犹太会堂遗址",
+            "从市区街道一侧开始，免费从外围辨认遗址轮廓，行程不依赖入内参观。"
+          ],
+          [
+            "纳伊姆·弗拉舍里步道",
+            "步行下到免费开放的海滨，回望顺坡而上的街巷，再与司机会合。"
+          ],
+          [
+            "莱库雷西城堡",
+            "打车上山。从开放的平地向西望科孚岛，避开凹凸不平的城墙。"
+          ]
+        ]
+      },
+      {
+        "name": "湿地林间漫步",
+        "plan": "清早前往布特林特。入口购票或将电子票存成 PDF。沿标记环线串起三处停留点，留 40–60 分钟走到出口，另留 30–60 分钟乘车回城。",
+        "stops": [
+          [
+            "古剧场",
+            "经 SH81 驾车抵达，再步行入园。站在步道上观察看台下方的积水。"
+          ],
+          [
+            "水门",
+            "步行经过洗礼堂，在园内观察石墙与水道边的植被如何交错。"
+          ],
+          [
+            "湖门",
+            "继续走过大教堂，在小径上停下来听鸟声。三处共用一张园票。"
+          ]
+        ]
+      },
+      {
+        "name": "从古堡到海岛",
+        "plan": "适合逛完遗址想看海的人。上午驾车出发，中途留时间吃午饭，回程留 30–50 分钟。在海滩落座前先问价格。",
+        "stops": [
+          [
+            "莱库雷西城堡",
+            "开车上山，从通常免费的公共观景区向南找海岸线。"
+          ],
+          [
+            "布特林特",
+            "下山沿 SH81 开过克萨米尔，购票入园后沿步道走向水道。"
+          ],
+          [
+            "克萨米尔拉古纳海滩",
+            "向北回开，在湾内眺望小岛。躺椅和船另收费。"
+          ]
+        ]
+      },
+      {
+        "name": "亲子海湾短走",
+        "plan": "趁早晨凉快步行，无需预约。孩子累了就折返，原路回港留 15–25 分钟。",
+        "stops": [
+          [
+            "渡轮港",
+            "从客运站外免费开放的公共街道看船。"
+          ],
+          [
+            "纳伊姆·弗拉舍里步道",
+            "沿铺装路向东走，找张长椅，和孩子数数有几艘船换了位置。"
+          ],
+          [
+            "萨兰达公共海滩",
+            "步行到免费卵石滩。婴儿车留在铺装路上，孩子保持在伸手可及处。"
+          ]
+        ]
+      },
+      {
+        "name": "山脊背后的田野",
+        "plan": "想看乡间风景可包车往返半天，上午出发，回程留 25–45 分钟。先查菲尼克开放日，尤其是非夏季的周一。",
+        "stops": [
+          [
+            "菲尼克村",
+            "乘车进入内陆，在村内公共道路上抬头找古城山脊，别穿过私人农田。"
+          ],
+          [
+            "腓尼基古城考古公园",
+            "乘车继续上山，在入口核对票价，沿指定步道回望田野。"
+          ],
+          [
+            "梅索波塔姆圣尼古拉修道院",
+            "乘车到修道院外，以看外观为主。入内前询问开放情况和费用，遮住肩膝。"
+          ]
+        ]
+      }
+    ],
+    "tips": [
+      "出发前",
+      "分钟数依次为接驳 → 停留预算，未计排队。七八月走 SH81 多留余量。小额消费备列克，提前确认能否刷卡。离线保存地图、证件和保险副本，按护照查入境要求。报警拨 112。"
+    ],
+    "questions": [
+      [
+        "看城堡必须消费吗？",
+        "公共观景区通常免费。露台座位、饮品和餐食按餐厅规则另计。活动期间留意现场限行告示。"
+      ],
+      [
+        "不开车能去布特林特吗？",
+        "园方列有旅游季经克萨米尔的公交。出发前在当地核对末班回程，另加等车时间。"
+      ],
+      [
+        "哪条路适合婴儿车？",
+        "走 D 线铺装段。沙滩有卵石，考古遗址路面起伏。"
+      ],
+      [
+        "等渡轮时能走 B 线吗？",
+        "要先落实往返车辆，留足登船手续时间。回程没把握就留在海滨。"
+      ]
+    ]
+  }
+}

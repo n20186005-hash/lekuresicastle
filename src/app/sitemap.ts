@@ -24,6 +24,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
   ];
 
   for (const locale of routing.locales) {
+    entries.push({
+      url: localeUrl(locale, '/saranda-travel-map'),
+      changeFrequency: 'monthly',
+      priority: 0.8,
+      alternates: { languages: sharedPathLanguages('/saranda-travel-map') },
+    });
     for (const page of sharedPages) {
       entries.push({
         url: localeUrl(locale as Locale, page.path),

@@ -121,39 +121,12 @@
     ]
   },
   "weather": {
-    "title": "Météo et horaires du coucher du soleil",
-    "subtitle": "Conditions en temps réel au-dessus de Saranda — vérifiez avant de monter à la colline.",
-    "current": "Conditions actuelles",
-    "temp": "Température",
-    "feelsLike": "Ressenti",
-    "wind": "Vent",
-    "humidity": "Humidité",
-    "sunrise": "Lever du soleil",
+    "title": "Météo et coucher du soleil",
+    "subtitle": "Avant de monter au château, vérifiez la date du bulletin et cherchez la région de Vlorë. Les prévisions sont régionales et ne portent pas spécifiquement sur le sommet.",
+    "bulletin": "Consulter le bulletin météo et risques naturels de l’IGEO (en albanais)",
+    "external": "Cette page ne demande aucune donnée météo automatiquement. Lorsque vous ouvrez le lien, le site de l’Institut albanais des géosciences reçoit votre adresse IP et des informations sur votre navigateur.",
     "sunset": "Coucher du soleil",
-    "sunsetTip": "Arrivez 45–60 minutes avant le coucher du soleil pour profiter de l'heure dorée sur Corfou.",
-    "forecast": "Prévisions sur 7 jours",
-    "precip": "Précipitations",
-    "precipNone": "Sec",
-    "rainChance": "Probabilité de pluie",
-    "umbrellaYes": "La pluie est probable aujourd'hui — emportez un parapluie ou un imperméable léger pour le sommet.",
-    "umbrellaNo": "Aucune pluie prévue aujourd'hui — bonnes conditions pour la montée et le point d'observation.",
-    "loading": "Chargement de la météo en temps réel…",
-    "error": "La météo en temps réel est temporairement indisponible — consultez les prévisions locales du jour.",
-    "updated": "Météo en temps réel, mise à jour à chaque heure",
-    "conditions": {
-      "clear": "Ciel dégagé",
-      "mainlyClear": "Plutôt dégagé",
-      "partlyCloudy": "Partiellement nuageux",
-      "overcast": "Couvert",
-      "fog": "Brouillard",
-      "drizzle": "Bruine",
-      "rain": "Pluie",
-      "freezingRain": "Pluie verglaçante",
-      "snow": "Neige",
-      "showers": "Averses de pluie",
-      "snowShowers": "Averses de neige",
-      "thunderstorm": "Orage"
-    }
+    "sunsetTip": "Arrivez 45–60 minutes avant le coucher du soleil pour profiter de l'heure dorée sur Corfou."
   },
   "faq": {
     "title": "Questions fréquentes",
@@ -513,6 +486,10 @@
       {
         "heading": "Sécurité et protection des données",
         "content": "Nous nous engageons à protéger la sécurité de vos données privées et ne vendrons, ne louerons ni n'échangerons vos données de navigation avec des organisations commerciales tierces."
+      },
+      {
+        "heading": "Liens d’affiliation vers Viator",
+        "content": "Nous pouvons percevoir une commission si vous réservez via un lien promotionnel vers Viator. Un clic sur ce lien peut transmettre à Viator un identifiant de campagne, votre adresse IP et des informations sur votre appareil et votre navigateur. Viator traite les réservations sur son propre site et peut y déposer ou lire des cookies. Nous ne contrôlons pas les cookies de Viator."
       }
     ]
   },

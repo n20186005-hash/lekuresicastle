@@ -121,39 +121,12 @@
     ]
   },
   "weather": {
-    "title": "Moti & Oraret e Perëndimit",
-    "subtitle": "Kushtet e gjalla mbi Sarandën — kontrollojini para se të ngjiteni në kodër.",
-    "current": "Kushtet Aktuale",
-    "temp": "Temperatura",
-    "feelsLike": "Ndjehet Si",
-    "wind": "Era",
-    "humidity": "Lagështia",
-    "sunrise": "Lindja e Diellit",
+    "title": "Moti dhe perëndimi i diellit",
+    "subtitle": "Para se të ngjiteni në kala, kontrolloni datën e buletinit dhe kërkoni qarkun e Vlorës. Parashikimi mbulon rajonin, jo posaçërisht majën e kodrës.",
+    "bulletin": "Hapni buletinin e IGJEO për motin dhe rreziqet natyrore",
+    "external": "Kjo faqe nuk kërkon automatikisht të dhëna për motin. Kur hapni lidhjen, faqja e Institutit të Gjeoshkencave merr adresën tuaj IP dhe informacion për shfletuesin tuaj.",
     "sunset": "Perëndimi i Diellit",
-    "sunsetTip": "Arritni 45–60 minuta para perëndimit për të kapur orën e artë mbi Korfuzin.",
-    "forecast": "Parashikimi 7-Ditësh",
-    "precip": "Reshqitje",
-    "precipNone": "Thatë",
-    "rainChance": "Shans për shi",
-    "umbrellaYes": "Sot ka gjasa për shi — merrni çati ose një mantel të lehtë për në kodër.",
-    "umbrellaNo": "Sot nuk pritet shi — kushte të mira për ngjitje dhe pamje.",
-    "loading": "Duke ngarkuar motin e gjallë…",
-    "error": "Moti i gjallë është përkohësisht i padisponueshëm — kontrolloni parashikimin lokal atë ditë.",
-    "updated": "Mot i drejtpërdrejtë, i përditësuar vazhdimisht",
-    "conditions": {
-      "clear": "Qiell i kthjellët",
-      "mainlyClear": "Kryesisht i kthjellët",
-      "partlyCloudy": "Pjesërisht me re",
-      "overcast": "Me re",
-      "fog": "Mjegull",
-      "drizzle": "Rrëshqitje e lehtë",
-      "rain": "Shi",
-      "freezingRain": "Shi i ngrirë",
-      "snow": "Dëborë",
-      "showers": "Dush me shi",
-      "snowShowers": "Dush me dëborë",
-      "thunderstorm": "Stuhi me bubullima"
-    }
+    "sunsetTip": "Arritni 45–60 minuta para perëndimit për të kapur orën e artë mbi Korfuzin."
   },
   "faq": {
     "title": "Pyetjet e Bëra më Shpesh",
@@ -513,6 +486,10 @@
       {
         "heading": "Siguria dhe Mbrojtja e të Dhënave",
         "content": "Ne jemi të përkushtuar të mbrojmë sigurinë e të dhënave tuaja të privatësisë dhe nuk do të shesim, japim me qira ose tregtojmë të dhënat tuaja të shfletimit te organizatat tregtare të palëve të treta."
+      },
+      {
+        "heading": "Lidhjet e partneritetit me Viator",
+        "content": "Mund të marrim komision kur rezervoni përmes një lidhjeje promovuese për Viator. Kur klikoni, Viator mund të marrë identifikuesin e fushatës, adresën tuaj IP dhe të dhëna për pajisjen dhe shfletuesin tuaj. Viator përpunon rezervimet në faqen e vet dhe mund të vendosë ose të lexojë skedarë cookie atje. Ne nuk i kontrollojmë skedarët cookie të Viator."
       }
     ]
   },

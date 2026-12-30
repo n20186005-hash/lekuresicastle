@@ -121,39 +121,12 @@
     ]
   },
   "weather": {
-    "title": "Weather & Sunset Times",
-    "subtitle": "Live conditions above Saranda — check before you head up the hill.",
-    "current": "Current Conditions",
-    "temp": "Temperature",
-    "feelsLike": "Feels Like",
-    "wind": "Wind",
-    "humidity": "Humidity",
-    "sunrise": "Sunrise",
+    "title": "Weather and sunset planning",
+    "subtitle": "Before heading up to the castle, check the bulletin date and look for Vlorë County. The forecast covers the region, not the hilltop itself.",
+    "bulletin": "View the IGEO weather and natural hazards bulletin (Albanian)",
+    "external": "This page makes no automatic weather requests. Opening the link takes you to Albania’s Institute of Geosciences, which receives your IP address and browser information.",
     "sunset": "Sunset",
-    "sunsetTip": "Arrive 45–60 minutes before sunset to catch the golden hour over Corfu.",
-    "forecast": "7-Day Forecast",
-    "precip": "Precipitation",
-    "precipNone": "Dry",
-    "rainChance": "Rain chance",
-    "umbrellaYes": "Rain is likely today — bring an umbrella or a light raincoat for the hilltop.",
-    "umbrellaNo": "No rain expected today — good conditions for the walk up and the viewpoint.",
-    "loading": "Loading live weather…",
-    "error": "Live weather is temporarily unavailable — check the local forecast on the day.",
-    "updated": "Live weather, updated around the clock",
-    "conditions": {
-      "clear": "Clear sky",
-      "mainlyClear": "Mainly clear",
-      "partlyCloudy": "Partly cloudy",
-      "overcast": "Overcast",
-      "fog": "Fog",
-      "drizzle": "Drizzle",
-      "rain": "Rain",
-      "freezingRain": "Freezing rain",
-      "snow": "Snow",
-      "showers": "Rain showers",
-      "snowShowers": "Snow showers",
-      "thunderstorm": "Thunderstorm"
-    }
+    "sunsetTip": "Arrive 45–60 minutes before sunset to catch the golden hour over Corfu."
   },
   "faq": {
     "title": "Frequently Asked Questions",
@@ -513,6 +486,10 @@
       {
         "heading": "Data Security and Protection",
         "content": "We are committed to protecting the security of your privacy data and will not sell, rent, or trade your browsing data to third-party commercial organizations."
+      },
+      {
+        "heading": "Viator affiliate links",
+        "content": "We may earn a commission when you book through a promotional link to Viator. Clicking the link may send Viator a campaign identifier, your IP address and information about your device and browser. Viator processes bookings on its own site and may set or read cookies there. We do not control Viator’s cookies."
       }
     ]
   },

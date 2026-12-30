@@ -27,6 +27,13 @@ self.addEventListener('fetch', (event) => {
   const { request } = event;
   if (request.method !== 'GET') return;
 
+  // Let the browser handle the standalone maps without the cached homepage fallback.
+  const url = new URL(request.url);
+  if (
+    url.origin === self.location.origin &&
+    /^\/(?:en|sq|it|fr|zh)\/saranda-travel-map(?:\/|\.html|\/index\.html)?$/.test(url.pathname)
+  ) return;
+
   // HTML 导航：网络优先，失败回退缓存
   if (request.mode === 'navigate') {
     event.respondWith(

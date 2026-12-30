@@ -121,39 +121,12 @@
     ]
   },
   "weather": {
-    "title": "天气与日落时间",
-    "subtitle": "萨兰达上空的实时天气——上山前先看一眼。",
-    "current": "当前天气",
-    "temp": "气温",
-    "feelsLike": "体感温度",
-    "wind": "风速",
-    "humidity": "湿度",
-    "sunrise": "日出",
+    "title": "天气与日落安排",
+    "subtitle": "上山前先核对公报日期，再查找发罗拉州（Vlorë）的信息。区域预报无法反映城堡山顶的实时天气。",
+    "bulletin": "查看阿尔巴尼亚地球科学研究所气象与自然灾害公报（阿尔巴尼亚语）",
+    "external": "本页不会自动请求天气数据。点击链接后，研究所网站会收到您的 IP 地址和浏览器信息。",
     "sunset": "日落",
-    "sunsetTip": "请在日落前 45–60 分钟到达，捕捉科孚岛上空的黄金时刻。",
-    "forecast": "未来 7 天",
-    "precip": "降水",
-    "precipNone": "无降水",
-    "rainChance": "降雨概率",
-    "umbrellaYes": "今日可能降雨——上山请携带雨伞或轻便雨衣。",
-    "umbrellaNo": "今日预计无雨——适合上山与观景。",
-    "loading": "正在加载实时天气…",
-    "error": "实时天气暂时不可用——请当天查看当地预报。",
-    "updated": "实时天气，持续更新",
-    "conditions": {
-      "clear": "晴天",
-      "mainlyClear": "大致晴朗",
-      "partlyCloudy": "局部多云",
-      "overcast": "阴天",
-      "fog": "有雾",
-      "drizzle": "毛毛雨",
-      "rain": "下雨",
-      "freezingRain": "冻雨",
-      "snow": "下雪",
-      "showers": "阵雨",
-      "snowShowers": "阵雪",
-      "thunderstorm": "雷暴"
-    }
+    "sunsetTip": "请在日落前 45–60 分钟到达，捕捉科孚岛上空的黄金时刻。"
   },
   "faq": {
     "title": "常见问题解答",
@@ -513,6 +486,10 @@
       {
         "heading": "数据安全与保护",
         "content": "我们致力于保护您的隐私数据安全，不会将您的浏览数据出售、出租或交易给第三方商业组织。"
+      },
+      {
+        "heading": "Viator 第三方推广链接",
+        "content": "通过本站的 Viator 推广链接预订，我们可能获得佣金。点击链接时，Viator 可能收到推广活动标识、您的 IP 地址、设备和浏览器信息。订单由 Viator 在其网站上处理。Viator 可能在其网站上设置或读取 Cookie，本站无法控制这些 Cookie。"
       }
     ]
   },
